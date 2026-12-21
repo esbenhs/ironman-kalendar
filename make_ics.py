@@ -214,13 +214,19 @@ def bike_event(i, d, date, txt, is_sun, kind="Cykel", test_done=False):
         extra = ["Kan rykkes til onsdag 14/7, hvis ugen er for presset."] + extra
     return compose(head, prog, fuel if "FTP-test" not in txt else None, zones, extra, tail)
 
+# Flyttede enkeltpas: planlagt dato -> ny dato
+MOVED = {
+    dt.date(2026, 12, 21): dt.date(2026, 12, 22),   # sprunget over mandag, løbes tirsdag samme dag som svømning
+}
+
 for i, d in enumerate(rows, start=1):
     mon = d['mon']
     # mandag – løb
     prog, mins = run_program(d['mon_txt'], i)
-    add(mon, "run", f"Løb: {d['mon_txt']}",
-        compose(header(i, d, mon), prog, fuel_run(i, mins) if "test" not in d['mon_txt'] else None, RUN_ZONES,
-                tail=TAIL_TEST if "test" in d['mon_txt'] else None))
+    run_day = MOVED.get(mon, mon)
+    add(run_day, "run", f"Løb: {d['mon_txt']}",
+        compose(header(i, d, run_day), prog, fuel_run(i, mins) if "test" not in d['mon_txt'] else None, RUN_ZONES,
+                tail=TAIL_TEST if "test" in d['mon_txt'] else ("Flyttet fra mandag. Løb og svømning samme dag: hold løbet helt roligt." if mon in MOVED else None)))
     # onsdag – cykel
     wed = mon + dt.timedelta(days=2)
     add(wed, "bike", f"Cykel: {d['wed_txt']}", bike_event(i, d, wed, d['wed_txt'], False))
@@ -228,7 +234,8 @@ for i, d in enumerate(rows, start=1):
     sun = mon + dt.timedelta(days=6)
     if i == 38:
         prog, _ = run_program(d['sat_txt'], i, is_act=True)
-        add(sat, "act", f"Aktivering: {d['sat_txt']}", compose(header(i, d, sat), prog))
+        fri = RACE - dt.timedelta(days=1)
+        add(fri, "act", f"Aktivering: {d['sat_txt']}", compose(header(i, d, fri), prog))
         race = [
             "Mål: gennemfør, nyd det og hold tilbage i starten. Skøn (dec 2026): ca. 11:50 (spænd 11:20–12:30).",
             "Svømning: forvent ca. 1:15. Start roligt, find gode fødder, tag det ikke for hårdt.",
@@ -239,7 +246,7 @@ for i, d in enumerate(rows, start=1):
         ]
         fuel = ("Cykel: 80 g kulhydrat/t (op til 90, hvis trænet) · Løb: 50–60 g/t (op til 70) · drik 500–750 ml/t med salt. "
                 "Brug kun produkter, du har trænet med. Medbring dine egne gels.")
-        add(sun, "race", "IRONMAN KALMAR", compose(header(i, d, sun), race, fuel, None, None,
+        add(RACE, "race", "IRONMAN KALMAR", compose(header(i, d, RACE), race, fuel, None, None,
             "Tjek starttidspunkt og regler i athlete guide."))
     else:
         sk = d.get('sat_kind', 'Løb')

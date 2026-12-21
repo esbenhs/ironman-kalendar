@@ -38,4 +38,4 @@
 | 35 · 26/7 | 12 km: 6 km Ironman-pace | 90': 3×15' race-watt (TT) | 255': 2×60' race-watt + 40' brick-løb (generalprøve) | Hvile (1/8 er optaget) | 9,6 | Specifik – Generalprøve flyttet til lørdag 31/7. Sidste store pas |
 | 36 · 2/8 | 8 km: 4 km Ironman-pace | 60': 3×10' race-watt | 10 km Z2 | 90' Z2 | 5,3 | Taper – Taper 1. Let uge (1.–8. aug) |
 | 37 · 9/8 | 8 km Z2 + 4 strides | 60': 3×8' race-watt | 12 km Z2 | 105': 3×5' race-watt | 6,4 | Taper – Taper 2 |
-| 38 · 16/8 | 6 km Z2 + 4 strides | 40' let + 3×3' race-watt | 10' jog + 15' cykel | **LØBSDAG 22/8** | 2,5 | Taper – Løbsuge |
+| 38 · 16/8 | 6 km Z2 + 4 strides | 40' let + 3×3' race-watt | Fre 20/8: 10' jog + 15' cykel; **LØBSDAG lør 21/8** | – | 2,5 | Taper – Løbsuge |

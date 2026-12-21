@@ -1,7 +1,7 @@
 import datetime as dt, json
 
 start = dt.date(2026, 11, 30)
-race = dt.date(2027, 8, 22)
+race = dt.date(2027, 8, 21)   # lørdag
 
 # (mon_km, mon_txt, wed_min, wed_txt, sat_km, sat_txt, sun_min, sun_txt, brick_min, note, phase, swim_min, sat_min_override)
 W = []
@@ -99,7 +99,7 @@ for i, d in enumerate(W, start=1):
 
 # race date check
 last_sun = start + dt.timedelta(weeks=37, days=6)
-assert last_sun == race and race.weekday() == 6, (last_sun, race)
+assert last_sun - dt.timedelta(days=1) == race and race.weekday() == 5, (last_sun, race)
 
 # print stats
 from collections import defaultdict
@@ -128,7 +128,8 @@ lines = ["| Uge · mandag | Man · løb | Ons · cykel | Lør · løb | Søn · 
 lines.append("| Start · 25/11 | – | I dag: hvile | 8 km Z2 (lør 28/11) | 75' Z2 (søn 29/11) | ca. 3 | Startuge, svømning torsdag |")
 for i, d in enumerate(rows, 1):
     sun = d['sun_txt']
-    if i == 38: sun = "**LØBSDAG 22/8**"
-    lines.append(f"| {i} · {dd(d['mon'])} | {d['mon_txt']} | {d['wed_txt']} | {d['sat_txt']} | {sun} | {dk(d['hours'])} | {d['phase']}{(' – ' + d['note']) if d['note'] else ''} |")
+    sat = d['sat_txt']
+    if i == 38: sat, sun = "Fre 20/8: " + d['sat_txt'] + "; **LØBSDAG lør 21/8**", "–"
+    lines.append(f"| {i} · {dd(d['mon'])} | {d['mon_txt']} | {d['wed_txt']} | {sat} | {sun} | {dk(d['hours'])} | {d['phase']}{(' – ' + d['note']) if d['note'] else ''} |")
 open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'ugeskema.md'), 'w', encoding='utf-8').write("\n".join(lines))
 print("\n".join(lines))
