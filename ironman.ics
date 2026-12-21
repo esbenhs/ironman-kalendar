@@ -1,0 +1,2710 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ironman Kalmar 2027//DA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ironman Kalmar 2027
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-11-28-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Startuge. Rolig Z2 (5:40–6:00/km).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-11-29-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Cykel: 75' Z2
+DESCRIPTION:Startuge. Rolig Z2 på hometrainer.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-11-30-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Uge 1 af 38 · Basis 1 · ca. 6\,4 t i alt inkl. svømning (tir
+ /tor med træner) · Start. Alt let i Z2 · 37 uger til Ironman\n\nPROGRAM
+ \n• Rolig løbetur: 8 km i Z2 (5:40–6:00/km). Du skal kunne føre en s
+ amtale hele vejen – hold hellere igen end at presse.\n\nZONER\nLøbezone
+ r (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15
+ –5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km 
+ af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-02-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Cykel: 60' Z2 + 5×1' kadence 100
+DESCRIPTION:Uge 1 af 38 · Basis 1 · ca. 6\,4 t i alt inkl. svømning (tir
+ /tor med træner) · Start. Alt let i Z2 · 37 uger til Ironman\n\nPROGRAM
+ \n• 60' rolig Z2 (135–175 W)\, kadence 85–95 rpm.\n• Drill midt i 
+ turen: 5×1' ved kadence 100 rpm i let gear og rolig puls\, med 1' normal 
+ kadence imellem.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genbereg
+ nes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spo
+ t 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95
+  rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-05-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Løb: 11 km Z2
+DESCRIPTION:Uge 1 af 38 · Basis 1 · ca. 6\,4 t i alt inkl. svømning (tir
+ /tor med træner) · Start. Alt let i Z2 · 37 uger til Ironman\n\nPROGRAM
+ \n• Rolig løbetur: 11 km i Z2 (5:40–6:00/km). Du skal kunne føre en 
+ samtale hele vejen – hold hellere igen end at presse.\n\nZONER\nLøbezon
+ er (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15
+ –5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km 
+ af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-06-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Cykel: 90' Z2
+DESCRIPTION:Uge 1 af 38 · Basis 1 · ca. 6\,4 t i alt inkl. svømning (tir
+ /tor med træner) · Start. Alt let i Z2 · 37 uger til Ironman\n\nPROGRAM
+ \n• 90' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn 
+ og undgå at køre for hårdt – turen skal føles let.\n\nZONER\nCykelzo
+ ner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-07-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Løb: 8 km Z2 + 4 strides
+DESCRIPTION:Uge 2 af 38 · Basis 1 · ca. 7\,0 t i alt inkl. svømning (tir
+ /tor med træner) · FTP-test onsdag · 36 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 8 km i Z2 (5:40–6:00/km). Du skal kunne føre en sam
+ tale hele vejen – hold hellere igen end at presse.\n• Til sidst 4 stri
+ des: ca. 20 sek. glidende acceleration til omkring 5 km-fart (ikke sprint)
+ \, 60 sek. gang/jog imellem. Skal føles let og afslappet.\n\nZONER\nLøbe
+ zoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:
+ 15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 k
+ m af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-09-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Cykel: FTP-test (20')
+DESCRIPTION:Uge 2 af 38 · Basis 1 · ca. 7\,0 t i alt inkl. svømning (tir
+ /tor med træner) · FTP-test onsdag · 36 uger til Ironman\n\nPROGRAM\n
+ • Mål: din FTP (≈ 95 % af gennemsnitswatten over 20').\n• Opvarmnin
+ g (20'): 10' let\, 3×1' hurtigt (høj kadence) med 1' let imellem\, 5' le
+ t.\n• Test: 20' så hårdt og jævnt\, du kan – start kontrolleret\, d
+ e sidste 5' kan du give alt. Kadence 90–95 rpm\, sid ned\, ingen sprints
+ .\n• Nedkøling: 10' let.\n• Skriv til Claude: gennemsnitswatt\, genne
+ msnits- og maxpuls\, RPE (1–10) og hvordan benene var.\n\n➜ Gennemfør
+ t 9/12: 250 W i snit\, 91 rpm → FTP ≈ 238 W (foreløbigt\, trætte ben
+ ).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver
+  FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W 
+ · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.\n\nZoner
+ ne i kalenderen er foreløbige – send resultatet til Claude\, så opdate
+ res de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-12-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 2 af 38 · Basis 1 · ca. 7\,0 t i alt inkl. svømning (tir
+ /tor med træner) · FTP-test onsdag · 36 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nZONER\nLøbezoner
+  (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–
+ 5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km af 
+ maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-13-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Cykel: 105' Z2
+DESCRIPTION:Uge 2 af 38 · Basis 1 · ca. 7\,0 t i alt inkl. svømning (tir
+ /tor med træner) · FTP-test onsdag · 36 uger til Ironman\n\nPROGRAM\n
+ • 105' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn o
+ g undgå at køre for hårdt – turen skal føles let.\n\nZONER\nCykelzon
+ er (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–
+ 175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–17
+ 0 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-14-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Løb: 9 km Z2
+DESCRIPTION:Uge 3 af 38 · Basis 1 · ca. 7\,4 t i alt inkl. svømning (tir
+ /tor med træner) · 35 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 9
+  km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – h
+ old hellere igen end at presse.\n\nERNÆRING\nVand er nok på så kort et 
+ løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40
+ –6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · 
+ racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-16-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Cykel: 75' Z2 + 4×4' høj kadence
+DESCRIPTION:Uge 3 af 38 · Basis 1 · ca. 7\,4 t i alt inkl. svømning (tir
+ /tor med træner) · 35 uger til Ironman\n\nPROGRAM\n• 75' rolig Z2 (135
+ –175 W)\, kadence 85–95 rpm.\n• Drill midt i turen: 4×4' ved kadenc
+ e 100–105 rpm i let gear og rolig puls\, med 4' normal kadence imellem.\
+ n\nERNÆRING\nVand er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 2
+ 38 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · 
+ tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65
+ –72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-19-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Løb: 13 km Z2
+DESCRIPTION:Uge 3 af 38 · Basis 1 · ca. 7\,4 t i alt inkl. svømning (tir
+ /tor med træner) · 35 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 1
+ 3 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – 
+ hold hellere igen end at presse.\n\nERNÆRING\nVand er nok på så kort et
+  løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40
+ –6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · 
+ racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-20-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 3 af 38 · Basis 1 · ca. 7\,4 t i alt inkl. svømning (tir
+ /tor med træner) · 35 uger til Ironman\n\nPROGRAM\n• 120' rolig Z2 (13
+ 5–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre for
+  hårdt – turen skal føles let.\n\nERNÆRING\nMål: 30–40 g kulhydrat
+ /t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (k
+ nivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 
+ g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, 
+ banan\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\
+ nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-
+ test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · ra
+ ce-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-21-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Løb: 6 km Z2
+DESCRIPTION:Uge 4 af 38 · Basis 1 · ca. 5\,8 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning (jul) · 34 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 6 km i Z2 (5:40–6:00/km). Du skal kunne føre en sam
+ tale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er
+  nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-t
+ esten 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træ
+ ning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-23-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Cykel: 60' Z2
+DESCRIPTION:Uge 4 af 38 · Basis 1 · ca. 5\,8 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning (jul) · 34 uger til Ironman\n\nPROGRAM\n
+ • 60' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og
+  undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVand 
+ er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-26-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Løb: 10 km Z2
+DESCRIPTION:Uge 4 af 38 · Basis 1 · ca. 5\,8 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning (jul) · 34 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 10 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand e
+ r nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-
+ testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-27-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Cykel: 75' Z2
+DESCRIPTION:Uge 4 af 38 · Basis 1 · ca. 5\,8 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning (jul) · 34 uger til Ironman\n\nPROGRAM\n
+ • 75' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og
+  undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVand 
+ er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-28-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Løb: 9 km Z2 + 4 strides
+DESCRIPTION:Uge 5 af 38 · Basis 1 · ca. 8\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Første tempo på cyklen · 33 uger til Ironman\n\nPR
+ OGRAM\n• Rolig løbetur: 9 km i Z2 (5:40–6:00/km). Du skal kunne føre
+  en samtale hele vejen – hold hellere igen end at presse.\n• Til sidst
+  4 strides: ca. 20 sek. glidende acceleration til omkring 5 km-fart (ikke 
+ sprint)\, 60 sek. gang/jog imellem. Skal føles let og afslappet.\n\nERNÆ
+ RING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige 
+ indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironma
+ n-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2026-12-30-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Cykel: 75': 2×10' tempo
+DESCRIPTION:Uge 5 af 38 · Basis 1 · ca. 8\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Første tempo på cyklen · 33 uger til Ironman\n\nPR
+ OGRAM\n• 75' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger 
+ (3×20 sek. hurtigere).\n• Hovedsæt: 2×10' tempo (180–205 W) med 4' 
+ helt let imellem.\n• Resten (ca. 31') og 5' nedkøling i Z2 (135–175 W
+ ).\n\nERNÆRING\nVand er nok på så kort en tur.\n\nZONER\nCykelzoner (FT
+ P 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W 
+ · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (6
+ 5–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-02-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Løb: 14 km Z2
+DESCRIPTION:Uge 5 af 38 · Basis 1 · ca. 8\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Første tempo på cyklen · 33 uger til Ironman\n\nPR
+ OGRAM\n• Rolig løbetur: 14 km i Z2 (5:40–6:00/km). Du skal kunne før
+ e en samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\
+ nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indti
+ l 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pac
+ e i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-03-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Cykel: 160' Z2
+DESCRIPTION:Uge 5 af 38 · Basis 1 · ca. 8\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Første tempo på cyklen · 33 uger til Ironman\n\nPR
+ OGRAM\n• 160' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen 
+ jævn og undgå at køre for hårdt – turen skal føles let.\n\nERNÆRIN
+ G\nMål: 30–40 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15
+ –20'. Drik 500–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: s
+ ukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele suk
+ ker med 1 del maltodextrin)\, banan\, hvidt brød med marmelade\, gels. Br
+ ug kun det\, du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-04-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Løb: 9 km Z2
+DESCRIPTION:Uge 6 af 38 · Basis 1 · ca. 8\,6 t i alt inkl. svømning (tir
+ /tor med træner) · 32 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 9
+  km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – h
+ old hellere igen end at presse.\n\nERNÆRING\nVand er nok på så kort et 
+ løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40
+ –6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · 
+ racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-06-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Cykel: 75': 3×10' tempo
+DESCRIPTION:Uge 6 af 38 · Basis 1 · ca. 8\,6 t i alt inkl. svømning (tir
+ /tor med træner) · 32 uger til Ironman\n\nPROGRAM\n• 75' i alt.\n• O
+ pvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n•
+  Hovedsæt: 3×10' tempo (180–205 W) med 4' helt let imellem.\n• Reste
+ n (ca. 17') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVand er nok
+  på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – gen
+ beregnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · swee
+ t spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85
+ –95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-09-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Løb: 15 km Z2
+DESCRIPTION:Uge 6 af 38 · Basis 1 · ca. 8\,6 t i alt inkl. svømning (tir
+ /tor med træner) · 32 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 1
+ 5 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – 
+ hold hellere igen end at presse.\n\nERNÆRING\nVand er nok på så kort et
+  løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40
+ –6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · 
+ racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-10-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cykel: 180' Z2
+DESCRIPTION:Uge 6 af 38 · Basis 1 · ca. 8\,6 t i alt inkl. svømning (tir
+ /tor med træner) · 32 uger til Ironman\n\nPROGRAM\n• 180' rolig Z2 (13
+ 5–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre for
+  hårdt – turen skal føles let.\n\nERNÆRING\nMål: 30–40 g kulhydrat
+ /t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (k
+ nivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 
+ g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, 
+ banan\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\
+ nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-
+ test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · ra
+ ce-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-11-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Løb: 10 km Z2 + 4 strides
+DESCRIPTION:Uge 7 af 38 · Basis 1 · ca. 8\,9 t i alt inkl. svømning (tir
+ /tor med træner) · Start ernæringsøvelse · 31 uger til Ironman\n\nPRO
+ GRAM\n• Rolig løbetur: 10 km i Z2 (5:40–6:00/km). Du skal kunne føre
+  en samtale hele vejen – hold hellere igen end at presse.\n• Til sidst
+  4 strides: ca. 20 sek. glidende acceleration til omkring 5 km-fart (ikke 
+ sprint)\, 60 sek. gang/jog imellem. Skal føles let og afslappet.\n\nERNÆ
+ RING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige 
+ indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironma
+ n-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-13-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Cykel: 80': 3×12' tempo
+DESCRIPTION:Uge 7 af 38 · Basis 1 · ca. 8\,9 t i alt inkl. svømning (tir
+ /tor med træner) · Start ernæringsøvelse · 31 uger til Ironman\n\nPRO
+ GRAM\n• 80' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (
+ 3×20 sek. hurtigere).\n• Hovedsæt: 3×12' tempo (180–205 W) med 4' h
+ elt let imellem.\n• Resten (ca. 16') og 5' nedkøling i Z2 (135–175 W)
+ .\n\nERNÆRING\nVand er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP
+  238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W 
+ · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (6
+ 5–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-16-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Løb: 16 km Z2
+DESCRIPTION:Uge 7 af 38 · Basis 1 · ca. 8\,9 t i alt inkl. svømning (tir
+ /tor med træner) · Start ernæringsøvelse · 31 uger til Ironman\n\nPRO
+ GRAM\n• Rolig løbetur: 16 km i Z2 (5:40–6:00/km). Du skal kunne føre
+  en samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\n
+ Mål: 30–40 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30–40
+ ' fra ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på racedag
+ en – løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (forel
+ øbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 ·
+  Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton
+  6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-17-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cykel: 180' Z2 (øv ernæring)
+DESCRIPTION:Uge 7 af 38 · Basis 1 · ca. 8\,9 t i alt inkl. svømning (tir
+ /tor med træner) · Start ernæringsøvelse · 31 uger til Ironman\n\nPRO
+ GRAM\n• 180' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen j
+ ævn og undgå at køre for hårdt – turen skal føles let.\n\n➜ Førs
+ te lange ernæringsøvelse: hold 60 g kulhydrat/t hele turen og noter\, hv
+ ad maven siger.\n\nERNÆRING\nMål: 60 g kulhydrat/t. Start efter 15–20'
+  og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt pr. 500 ml
+ ). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/
+ t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt brød med 
+ marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykelzoner (FTP 
+ 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W ·
+  tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65
+ –72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-18-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Løb: 7 km Z2
+DESCRIPTION:Uge 8 af 38 · Basis 1 · ca. 6\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning + tests · 30 uger til Ironman\n\nPROGRAM
+ \n• Rolig løbetur: 7 km i Z2 (5:40–6:00/km). Du skal kunne føre en s
+ amtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand 
+ er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km
+ -testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-20-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Cykel: FTP-test (20')
+DESCRIPTION:Uge 8 af 38 · Basis 1 · ca. 6\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning + tests · 30 uger til Ironman\n\nPROGRAM
+ \n• Mål: din FTP (≈ 95 % af gennemsnitswatten over 20').\n• Opvarmn
+ ing (20'): 10' let\, 3×1' hurtigt (høj kadence) med 1' let imellem\, 5' 
+ let.\n• Test: 20' så hårdt og jævnt\, du kan – start kontrolleret\,
+  de sidste 5' kan du give alt. Kadence 90–95 rpm\, sid ned\, ingen sprin
+ ts.\n• Nedkøling: 10' let.\n• Brug samme cykel/hometrainer som 9/12 (
+ fitnesscyklen)\, så tallene kan sammenlignes.\n• Skriv til Claude: genn
+ emsnitswatt\, gennemsnits- og maxpuls\, RPE (1–10) og hvordan benene var
+ .\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver 
+ FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W 
+ · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.\n\nZoner
+ ne i kalenderen er foreløbige – send resultatet til Claude\, så opdate
+ res de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-23-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Løb: 5 km-test (9 km i alt)
+DESCRIPTION:Uge 8 af 38 · Basis 1 · ca. 6\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning + tests · 30 uger til Ironman\n\nPROGRAM
+ \n• Mål: din 5 km-tid\, som sætter dine løbezoner (tempo og Ironman-p
+ ace).\n• Opvarmning: 10–15' roligt løb + 4 strides.\n• Test: 5 km s
+ å jævnt og hårdt\, du kan\, på flad rute. Start ikke for hurtigt – d
+ e sidste 2 km skal være de hårdeste.\n• Nedjog: 2 km let (9 km i alt).
+ \n• Skriv til Claude: tid\, gennemsnits- og maxpuls\, rute og vejr.\n\nZ
+ ONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km 
+ · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, f
+ ørste 10 km af maraton 6:15–6:30.\n\nZonerne i kalenderen er foreløbig
+ e – send resultatet til Claude\, så opdateres de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-24-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Cykel: 90' Z2
+DESCRIPTION:Uge 8 af 38 · Basis 1 · ca. 6\,2 t i alt inkl. svømning (tir
+ /tor med træner) · Nedtrapning + tests · 30 uger til Ironman\n\nPROGRAM
+ \n• 90' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn 
+ og undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVan
+ d er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig
+  – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W
+  · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Ka
+ dence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-25-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Løb: 10 km: 15' tempo
+DESCRIPTION:Uge 9 af 38 · Basis 2 · ca. 8\,8 t i alt inkl. svømning (tir
+ /tor med træner) · 29 uger til Ironman\n\nPROGRAM\n• 10 km i alt.\n•
+  Opvarmning: 2–3 km Z2.\n• Hovedsæt: 15' tempo (5:15–5:30/km) – k
+ ontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\, mind
+ st 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n\nZON
+ ER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km ·
+  tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, fø
+ rste 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-27-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cykel: 75': 2×15' sweet spot
+DESCRIPTION:Uge 9 af 38 · Basis 2 · ca. 8\,8 t i alt inkl. svømning (tir
+ /tor med træner) · 29 uger til Ironman\n\nPROGRAM\n• 75' i alt.\n• O
+ pvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n•
+  Hovedsæt: 2×15' sweet spot (210–225 W) med 5' helt let imellem.\n• 
+ Resten (ca. 20') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVand e
+ r nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-30-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Løb: 16 km Z2
+DESCRIPTION:Uge 9 af 38 · Basis 2 · ca. 8\,8 t i alt inkl. svømning (tir
+ /tor med træner) · 29 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 1
+ 6 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – 
+ hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/t
+ . Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbet
+ \, med vand. Øv det\, du vil bruge på racedagen – løb er sværere for
+  maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 2
+ 3/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:
+ 00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-01-31-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cykel: 180' Z2
+DESCRIPTION:Uge 9 af 38 · Basis 2 · ca. 8\,8 t i alt inkl. svømning (tir
+ /tor med træner) · 29 uger til Ironman\n\nPROGRAM\n• 180' rolig Z2 (13
+ 5–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre for
+  hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. S
+ tart efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivsp
+ ids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr.
+  500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan
+ \, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONE
+ R\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test)
+ : Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-wa
+ tt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-01-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Løb: 10 km: 20' tempo
+DESCRIPTION:Uge 10 af 38 · Basis 2 · ca. 9\,0 t i alt inkl. svømning (ti
+ r/tor med træner) · 28 uger til Ironman\n\nPROGRAM\n• 10 km i alt.\n
+ • Opvarmning: 2–3 km Z2.\n• Hovedsæt: 20' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-03-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Cykel: 80': 3×12' sweet spot
+DESCRIPTION:Uge 10 af 38 · Basis 2 · ca. 9\,0 t i alt inkl. svømning (ti
+ r/tor med træner) · 28 uger til Ironman\n\nPROGRAM\n• 80' i alt.\n• 
+ Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n
+ • Hovedsæt: 3×12' sweet spot (210–225 W) med 4' helt let imellem.\n
+ • Resten (ca. 16') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVa
+ nd er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbi
+ g – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 
+ W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). K
+ adence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-06-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Løb: 17 km Z2
+DESCRIPTION:Uge 10 af 38 · Basis 2 · ca. 9\,0 t i alt inkl. svømning (ti
+ r/tor med træner) · 28 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 
+ 17 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen –
+  hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/
+ t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-07-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cykel: 180' Z2
+DESCRIPTION:Uge 10 af 38 · Basis 2 · ca. 9\,0 t i alt inkl. svømning (ti
+ r/tor med træner) · 28 uger til Ironman\n\nPROGRAM\n• 180' rolig Z2 (1
+ 35–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre fo
+ r hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. 
+ Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivs
+ pids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr
+ . 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, bana
+ n\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZON
+ ER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test
+ ): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-w
+ att 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-08-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Løb: 11 km: 25' tempo
+DESCRIPTION:Uge 11 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 27 uger til Ironman\n\nPROGRAM\n• 11 km i alt.\n
+ • Opvarmning: 2–3 km Z2.\n• Hovedsæt: 25' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-10-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Cykel: 80': 3×15' sweet spot
+DESCRIPTION:Uge 11 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 27 uger til Ironman\n\nPROGRAM\n• 80' i alt.\n• 
+ Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n
+ • Hovedsæt: 3×15' sweet spot (210–225 W) med 5' helt let imellem.\n
+ • Resten (ca. 5') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVan
+ d er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig
+  – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W
+  · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Ka
+ dence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-13-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Løb: 18 km Z2
+DESCRIPTION:Uge 11 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 27 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 
+ 18 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen –
+  hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/
+ t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-14-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Cykel: 200' Z2
+DESCRIPTION:Uge 11 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 27 uger til Ironman\n\nPROGRAM\n• 200' rolig Z2 (1
+ 35–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre fo
+ r hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. 
+ Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivs
+ pids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr
+ . 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, bana
+ n\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZON
+ ER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test
+ ): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-w
+ att 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-15-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Løb: 7 km Z2
+DESCRIPTION:Uge 12 af 38 · Basis 2 · ca. 6\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning · 26 uger til Ironman\n\nPROGRAM\n• R
+ olig løbetur: 7 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale 
+ hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er nok 
+ på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen
+  23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 
+ 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-17-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Cykel: 60' Z2
+DESCRIPTION:Uge 12 af 38 · Basis 2 · ca. 6\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning · 26 uger til Ironman\n\nPROGRAM\n• 6
+ 0' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undg
+ å at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVand er no
+ k på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – ge
+ nberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · swe
+ et spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 8
+ 5–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-20-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 12 af 38 · Basis 2 · ca. 6\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning · 26 uger til Ironman\n\nPROGRAM\n• R
+ olig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale
+  hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er nok
+  på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-teste
+ n 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning
+  6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-21-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Cykel: 90' Z2
+DESCRIPTION:Uge 12 af 38 · Basis 2 · ca. 6\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning · 26 uger til Ironman\n\nPROGRAM\n• 9
+ 0' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undg
+ å at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVand er no
+ k på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – ge
+ nberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · swe
+ et spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 8
+ 5–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-22-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Løb: 11 km: 25' tempo
+DESCRIPTION:Uge 13 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 25 uger til Ironman\n\nPROGRAM\n• 11 km i alt.\n
+ • Opvarmning: 2–3 km Z2.\n• Hovedsæt: 25' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-24-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Cykel: 80': 2×20' sweet spot
+DESCRIPTION:Uge 13 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 25 uger til Ironman\n\nPROGRAM\n• 80' i alt.\n• 
+ Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n
+ • Hovedsæt: 2×20' sweet spot (210–225 W) med 5' helt let imellem.\n
+ • Resten (ca. 15') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVa
+ nd er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbi
+ g – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 
+ W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). K
+ adence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-27-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Løb: 18 km Z2
+DESCRIPTION:Uge 13 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 25 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 
+ 18 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen –
+  hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/
+ t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-02-28-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Cykel: 200' Z2
+DESCRIPTION:Uge 13 af 38 · Basis 2 · ca. 9\,5 t i alt inkl. svømning (ti
+ r/tor med træner) · 25 uger til Ironman\n\nPROGRAM\n• 200' rolig Z2 (1
+ 35–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre fo
+ r hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. 
+ Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivs
+ pids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr
+ . 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, bana
+ n\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZON
+ ER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test
+ ): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-w
+ att 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-01-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Løb: 11 km: 25' tempo
+DESCRIPTION:Uge 14 af 38 · Basis 2 · ca. 9\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · 24 uger til Ironman\n\nPROGRAM\n• 11 km i alt.\n
+ • Opvarmning: 2–3 km Z2.\n• Hovedsæt: 25' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-03-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Cykel: 80': 3×15' sweet spot
+DESCRIPTION:Uge 14 af 38 · Basis 2 · ca. 9\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · 24 uger til Ironman\n\nPROGRAM\n• 80' i alt.\n• 
+ Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n
+ • Hovedsæt: 3×15' sweet spot (210–225 W) med 5' helt let imellem.\n
+ • Resten (ca. 5') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVan
+ d er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig
+  – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W
+  · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Ka
+ dence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-06-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Løb: 20 km Z2
+DESCRIPTION:Uge 14 af 38 · Basis 2 · ca. 9\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · 24 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 
+ 20 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen –
+  hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/
+ t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-07-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Cykel: 180' Z2
+DESCRIPTION:Uge 14 af 38 · Basis 2 · ca. 9\,4 t i alt inkl. svømning (ti
+ r/tor med træner) · 24 uger til Ironman\n\nPROGRAM\n• 180' rolig Z2 (1
+ 35–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre fo
+ r hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. 
+ Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivs
+ pids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr
+ . 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, bana
+ n\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZON
+ ER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test
+ ): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-w
+ att 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-08-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Løb: 11 km: 30' tempo
+DESCRIPTION:Uge 15 af 38 · Basis 2 · ca. 9\,9 t i alt inkl. svømning (ti
+ r/tor med træner) · 23 uger til Ironman\n\nPROGRAM\n• 11 km i alt.\n
+ • Opvarmning: 2–3 km Z2.\n• Hovedsæt: 30' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-10-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Cykel: 85': 3×15' sweet spot
+DESCRIPTION:Uge 15 af 38 · Basis 2 · ca. 9\,9 t i alt inkl. svømning (ti
+ r/tor med træner) · 23 uger til Ironman\n\nPROGRAM\n• 85' i alt.\n• 
+ Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n
+ • Hovedsæt: 3×15' sweet spot (210–225 W) med 5' helt let imellem.\n
+ • Resten (ca. 10') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVa
+ nd er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbi
+ g – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 
+ W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). K
+ adence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-13-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Løb: 18 km Z2
+DESCRIPTION:Uge 15 af 38 · Basis 2 · ca. 9\,9 t i alt inkl. svømning (ti
+ r/tor med træner) · 23 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 
+ 18 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen –
+  hold hellere igen end at presse.\n\nERNÆRING\nMål: 30–40 g kulhydrat/
+ t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-14-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Cykel: 215' Z2
+DESCRIPTION:Uge 15 af 38 · Basis 2 · ca. 9\,9 t i alt inkl. svømning (ti
+ r/tor med træner) · 23 uger til Ironman\n\nPROGRAM\n• 215' rolig Z2 (1
+ 35–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre fo
+ r hårdt – turen skal føles let.\n\nERNÆRING\nMål: 60 g kulhydrat/t. 
+ Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivs
+ pids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr
+ . 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, bana
+ n\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZON
+ ER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test
+ ): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-w
+ att 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-15-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Løb: 7 km Z2
+DESCRIPTION:Uge 16 af 38 · Basis 2 · ca. 7\,1 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning + tests · 22 uger til Ironman\n\nPROGRA
+ M\n• Rolig løbetur: 7 km i Z2 (5:40–6:00/km). Du skal kunne føre en 
+ samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand
+  er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 k
+ m-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i t
+ ræning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-17-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Cykel: FTP-test (20')
+DESCRIPTION:Uge 16 af 38 · Basis 2 · ca. 7\,1 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning + tests · 22 uger til Ironman\n\nPROGRA
+ M\n• Mål: din FTP (≈ 95 % af gennemsnitswatten over 20').\n• Opvarm
+ ning (20'): 10' let\, 3×1' hurtigt (høj kadence) med 1' let imellem\, 5'
+  let.\n• Test: 20' så hårdt og jævnt\, du kan – start kontrolleret\
+ , de sidste 5' kan du give alt. Kadence 90–95 rpm\, sid ned\, ingen spri
+ nts.\n• Nedkøling: 10' let.\n• Brug samme cykel/hometrainer som 9/12 
+ (fitnesscyklen)\, så tallene kan sammenlignes.\n• Skriv til Claude: gen
+ nemsnitswatt\, gennemsnits- og maxpuls\, RPE (1–10) og hvordan benene va
+ r.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver
+  FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W 
+ · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.\n\nZoner
+ ne i kalenderen er foreløbige – send resultatet til Claude\, så opdate
+ res de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-20-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Løb: 10 km-test (13 km i alt)
+DESCRIPTION:Uge 16 af 38 · Basis 2 · ca. 7\,1 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning + tests · 22 uger til Ironman\n\nPROGRA
+ M\n• Mål: din 10 km-tid\, som tjekker løbezonerne.\n• Opvarmning: 10
+ –15' roligt løb + 4 strides.\n• Test: 10 km jævnt og hårdt på flad
+  rute. Start 5–10 sek./km langsommere end din 5 km-pace og hold tempoet.
+ \n• Nedjog: 2 km let (13 km i alt).\n• Skriv til Claude: tid\, gennems
+ nits- og maxpuls\, rute og vejr.\n\nZONER\nLøbezoner (foreløbige indtil 
+ 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace 
+ i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.\
+ n\nZonerne i kalenderen er foreløbige – send resultatet til Claude\, s
+ å opdateres de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-21-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 16 af 38 · Basis 2 · ca. 7\,1 t i alt inkl. svømning (ti
+ r/tor med træner) · Nedtrapning + tests · 22 uger til Ironman\n\nPROGRA
+ M\n• 120' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jæv
+ n og undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nM
+ ål: 60 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15–20'. Dri
+ k 500–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i van
+ d (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 d
+ el maltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\
+ , du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genbereg
+ nes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spo
+ t 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95
+  rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-22-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Løb: 12 km: 30' tempo
+DESCRIPTION:Uge 17 af 38 · Opbygning · ca. 10\,2 t i alt inkl. svømning 
+ (tir/tor med træner) · Udendørssæson · 21 uger til Ironman\n\nPROGRAM
+ \n• 12 km i alt.\n• Opvarmning: 2–3 km Z2.\n• Hovedsæt: 30' tempo
+  (5:15–5:30/km) – kontrolleret hårdt\, du kan sige korte sætninger.\
+ n• Resten i Z2\, mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på s
+ å kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1
+ ): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00
+ –6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-24-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Cykel: 90': 3×15' sweet spot
+DESCRIPTION:Uge 17 af 38 · Opbygning · ca. 10\,2 t i alt inkl. svømning 
+ (tir/tor med træner) · Udendørssæson · 21 uger til Ironman\n\nPROGRAM
+ \n• 90' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×2
+ 0 sek. hurtigere).\n• Hovedsæt: 3×15' sweet spot (210–225 W) med 5' 
+ helt let imellem.\n• Resten (ca. 15') og 5' nedkøling i Z2 (135–175 W
+ ).\n\nERNÆRING\nVand er nok\, men vil du øve ernæringen\, så tag 30–
+ 40 g kulhydrat i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner
+  (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–17
+ 5 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 
+ W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-27-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Løb: 20 km Z2
+DESCRIPTION:Uge 17 af 38 · Opbygning · ca. 10\,2 t i alt inkl. svømning 
+ (tir/tor med træner) · Udendørssæson · 21 uger til Ironman\n\nPROGRAM
+ \n• Rolig løbetur: 20 km i Z2 (5:40–6:00/km). Du skal kunne føre en 
+ samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nMål
+ : 40–50 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30–40' fr
+ a ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på racedagen 
+ – løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (foreløb
+ ige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ir
+ onman-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:
+ 15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-28-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Cykel: 215' Z2 (udendørs hvis muligt)
+DESCRIPTION:Uge 17 af 38 · Opbygning · ca. 10\,2 t i alt inkl. svømning 
+ (tir/tor med træner) · Udendørssæson · 21 uger til Ironman\n\nPROGRAM
+ \n• 215' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn
+  og undgå at køre for hårdt – turen skal føles let.\n\n➜ Kør uden
+ dørs\, hvis vejret tillader det (ellers hometrainer). Øv bremsning\, svi
+ ng og at spise på cyklen.\n\nERNÆRING\nMål: 70 g kulhydrat/t. Start eft
+ er 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt
+  pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\
+ ; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt
+  brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykel
+ zoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-29-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 18 af 38 · Opbygning · ca. 9\,9 t i alt inkl. svømning (
+ tir/tor med træner) · Første brick · 20 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand e
+ r nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-
+ testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-03-31-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cykel: 80': 4×12' sweet spot
+DESCRIPTION:Uge 18 af 38 · Opbygning · ca. 9\,9 t i alt inkl. svømning (
+ tir/tor med træner) · Første brick · 20 uger til Ironman\n\nPROGRAM\n
+ • 80' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 
+ sek. hurtigere).\n• Hovedsæt: 4×12' sweet spot (210–225 W) med 4' he
+ lt let imellem.\n• Nedkøling: 5' let.\n\nERNÆRING\nVand er nok\, men v
+ il du øve ernæringen\, så tag 30–40 g kulhydrat i løbet af turen (ra
+ cedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genbere
+ gnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet sp
+ ot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–9
+ 5 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-03-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Løb: 22 km Z2
+DESCRIPTION:Uge 18 af 38 · Opbygning · ca. 9\,9 t i alt inkl. svømning (
+ tir/tor med træner) · Første brick · 20 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 22 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nMål: 
+ 40–50 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30–40' fra 
+ ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på racedagen –
+  løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (foreløbige
+  indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironm
+ an-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-04-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Cykel: 180' Z2 + 15' brick-løb
+DESCRIPTION:Uge 18 af 38 · Opbygning · ca. 9\,9 t i alt inkl. svømning (
+ tir/tor med træner) · Første brick · 20 uger til Ironman\n\nPROGRAM\n
+ • 180' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn o
+ g undgå at køre for hårdt – turen skal føles let.\n• Brick: skift 
+ hurtigt til løbesko (under 3 min) og løb 15' i Ironman-pace (6:00–6:15
+ /km) – ikke hurtigere\, selv om det føles let. De første 5' føles ben
+ ene underlige\; det er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 
+ 70 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500
+ –750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca
+ . 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del ma
+ ltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, du 
+ har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes e
+ fter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210
+ –225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-05-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Løb: 12 km: 30' tempo
+DESCRIPTION:Uge 19 af 38 · Opbygning · ca. 10\,8 t i alt inkl. svømning 
+ (tir/tor med træner) · Første race-watt-blok · 19 uger til Ironman\n\n
+ PROGRAM\n• 12 km i alt.\n• Opvarmning: 2–3 km Z2.\n• Hovedsæt: 30
+ ' tempo (5:15–5:30/km) – kontrolleret hårdt\, du kan sige korte sætn
+ inger.\n• Resten i Z2\, mindst 1 km nedkøling.\n\nERNÆRING\nVand er no
+ k på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-test
+ en 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i trænin
+ g 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-07-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Cykel: 90': 3×15' sweet spot
+DESCRIPTION:Uge 19 af 38 · Opbygning · ca. 10\,8 t i alt inkl. svømning 
+ (tir/tor med træner) · Første race-watt-blok · 19 uger til Ironman\n\n
+ PROGRAM\n• 90' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninge
+ r (3×20 sek. hurtigere).\n• Hovedsæt: 3×15' sweet spot (210–225 W) 
+ med 5' helt let imellem.\n• Resten (ca. 15') og 5' nedkøling i Z2 (135
+ –175 W).\n\nERNÆRING\nVand er nok\, men vil du øve ernæringen\, så t
+ ag 30–40 g kulhydrat i løbet af turen (racedagsproduktet).\n\nZONER\nCy
+ kelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 
+ 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 15
+ 5–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-10-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Løb: 20 km Z2
+DESCRIPTION:Uge 19 af 38 · Opbygning · ca. 10\,8 t i alt inkl. svømning 
+ (tir/tor med træner) · Første race-watt-blok · 19 uger til Ironman\n\n
+ PROGRAM\n• Rolig løbetur: 20 km i Z2 (5:40–6:00/km). Du skal kunne f
+ øre en samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRI
+ NG\nMål: 40–50 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30
+ –40' fra ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på ra
+ cedagen – løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (
+ foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:
+ 30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km af ma
+ raton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-11-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Cykel: 235': 45' race-watt + 15' brick
+DESCRIPTION:Uge 19 af 38 · Opbygning · ca. 10\,8 t i alt inkl. svømning 
+ (tir/tor med træner) · Første race-watt-blok · 19 uger til Ironman\n\n
+ PROGRAM\n• 235' i alt: ca. 75' Z2\, derefter 45' race-watt (155–170 W)
+ \, og de sidste ca. 115' Z2.\n• Kadencetest i race-watt-blokken: 3×15' 
+ ved 80 / 90 / 100 rpm på samme watt. Noter puls og hvor let det føles 
+ – vi vælger din racekadence ud fra det.\n• Brick: skift hurtigt til l
+ øbesko (under 3 min) og løb 15' i Ironman-pace (6:00–6:15/km) – ikke
+  hurtigere\, selv om det føles let. De første 5' føles benene underlige
+ \; det er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 70 g kulhydra
+ t/t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (
+ knivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40
+  g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\,
+  banan\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n
+ \nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP
+ -test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · r
+ ace-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-12-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Uge 20 af 38 · Opbygning · ca. 7\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning · 18 uger til Ironman\n\nPROGRAM\n•
+  Rolig løbetur: 8 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtal
+ e hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er no
+ k på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-test
+ en 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i trænin
+ g 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-14-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Cykel: 60' Z2
+DESCRIPTION:Uge 20 af 38 · Opbygning · ca. 7\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning · 18 uger til Ironman\n\nPROGRAM\n•
+  60' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og un
+ dgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nVand er 
+ nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – 
+ genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · s
+ weet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence
+  85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-17-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Løb: 14 km Z2
+DESCRIPTION:Uge 20 af 38 · Opbygning · ca. 7\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning · 18 uger til Ironman\n\nPROGRAM\n•
+  Rolig løbetur: 14 km i Z2 (5:40–6:00/km). Du skal kunne føre en samta
+ le hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er n
+ ok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-tes
+ ten 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træni
+ ng 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-18-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 20 af 38 · Opbygning · ca. 7\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning · 18 uger til Ironman\n\nPROGRAM\n•
+  120' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og u
+ ndgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nMål: 7
+ 0 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500
+ –750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca
+ . 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del ma
+ ltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, du 
+ har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes e
+ fter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210
+ –225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-19-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Løb: 12 km: 30' tempo
+DESCRIPTION:Uge 21 af 38 · Opbygning · ca. 10\,7 t i alt inkl. svømning 
+ (tir/tor med træner) · 17 uger til Ironman\n\nPROGRAM\n• 12 km i alt.\
+ n• Opvarmning: 2–3 km Z2.\n• Hovedsæt: 30' tempo (5:15–5:30/km) 
+ – kontrolleret hårdt\, du kan sige korte sætninger.\n• Resten i Z2\,
+  mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på så kort et løb.\n
+ \nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/
+ km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\
+ , første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-21-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Cykel: 90': 3×15' sweet spot
+DESCRIPTION:Uge 21 af 38 · Opbygning · ca. 10\,7 t i alt inkl. svømning 
+ (tir/tor med træner) · 17 uger til Ironman\n\nPROGRAM\n• 90' i alt.\n
+ • Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).
+ \n• Hovedsæt: 3×15' sweet spot (210–225 W) med 5' helt let imellem.\
+ n• Resten (ca. 15') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nV
+ and er nok\, men vil du øve ernæringen\, så tag 30–40 g kulhydrat i l
+ øbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, fore
+ løbig – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180
+ –205 W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af 
+ FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-24-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Løb: 22 km Z2
+DESCRIPTION:Uge 21 af 38 · Opbygning · ca. 10\,7 t i alt inkl. svømning 
+ (tir/tor med træner) · 17 uger til Ironman\n\nPROGRAM\n• Rolig løbetu
+ r: 22 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen 
+ – hold hellere igen end at presse.\n\nERNÆRING\nMål: 40–50 g kulhydr
+ at/t. Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i l
+ øbet\, med vand. Øv det\, du vil bruge på racedagen – løb er sværer
+ e for maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-tes
+ ten 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træni
+ ng 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-25-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Cykel: 215' Z2 + 15' brick-løb
+DESCRIPTION:Uge 21 af 38 · Opbygning · ca. 10\,7 t i alt inkl. svømning 
+ (tir/tor med træner) · 17 uger til Ironman\n\nPROGRAM\n• 215' rolig Z2
+  (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre
+  for hårdt – turen skal føles let.\n• Brick: skift hurtigt til løbe
+ sko (under 3 min) og løb 15' i Ironman-pace (6:00–6:15/km) – ikke hur
+ tigere\, selv om det føles let. De første 5' føles benene underlige\; d
+ et er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 70 g kulhydrat/t.
+  Start efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (kniv
+ spids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g p
+ r. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, ban
+ an\, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZO
+ NER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-tes
+ t): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-
+ watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-26-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Løb: 13 km Z2
+DESCRIPTION:Uge 22 af 38 · Opbygning · ca. 11\,4 t i alt inkl. svømning 
+ (tir/tor med træner) · Cykel-weekend · 16 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 13 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand e
+ r nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-
+ testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-04-28-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Cykel: 80': 4×12' sweet spot
+DESCRIPTION:Uge 22 af 38 · Opbygning · ca. 11\,4 t i alt inkl. svømning 
+ (tir/tor med træner) · Cykel-weekend · 16 uger til Ironman\n\nPROGRAM\n
+ • 80' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 
+ sek. hurtigere).\n• Hovedsæt: 4×12' sweet spot (210–225 W) med 4' he
+ lt let imellem.\n• Nedkøling: 5' let.\n\nERNÆRING\nVand er nok\, men v
+ il du øve ernæringen\, så tag 30–40 g kulhydrat i løbet af turen (ra
+ cedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genbere
+ gnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet sp
+ ot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–9
+ 5 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-01-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Løb: 20 km Z2
+DESCRIPTION:Uge 22 af 38 · Opbygning · ca. 11\,4 t i alt inkl. svømning 
+ (tir/tor med træner) · Cykel-weekend · 16 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 20 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nMål: 
+ 40–50 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30–40' fra 
+ ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på racedagen –
+  løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (foreløbige
+  indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironm
+ an-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-02-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Cykel: 270': 2×45' race-watt + 20' brick
+DESCRIPTION:Uge 22 af 38 · Opbygning · ca. 11\,4 t i alt inkl. svømning 
+ (tir/tor med træner) · Cykel-weekend · 16 uger til Ironman\n\nPROGRAM\n
+ • 270' i alt: ca. 70' Z2 først\, derefter 2×45' race-watt (155–170 W
+ ) med 10' Z2 imellem\, og de sidste ca. 100' Z2.\n• Hold watten jævn i 
+ blokkene (ikke over 72 % af FTP) – det er her\, du træner at holde race
+ tempoet\, når du er træt.\n• Brick: skift hurtigt til løbesko (under 
+ 3 min) og løb 20' i Ironman-pace (6:00–6:15/km) – ikke hurtigere\, se
+ lv om det føles let. De første 5' føles benene underlige\; det er norma
+ lt. Korte\, lette skridt.\n\nERNÆRING\nMål: 70 g kulhydrat/t. Start efte
+ r 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt 
+ pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\;
+  fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt 
+ brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykelz
+ oner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-03-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Løb: 12 km: 30' tempo
+DESCRIPTION:Uge 23 af 38 · Opbygning · ca. 11\,0 t i alt inkl. svømning 
+ (tir/tor med træner) · Løbe-weekend · 15 uger til Ironman\n\nPROGRAM\n
+ • 12 km i alt.\n• Opvarmning: 2–3 km Z2.\n• Hovedsæt: 30' tempo (
+ 5:15–5:30/km) – kontrolleret hårdt\, du kan sige korte sætninger.\n
+ • Resten i Z2\, mindst 1 km nedkøling.\n\nERNÆRING\nVand er nok på s
+ å kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1
+ ): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00
+ –6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-05-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Cykel: 90': 3×15' sweet spot
+DESCRIPTION:Uge 23 af 38 · Opbygning · ca. 11\,0 t i alt inkl. svømning 
+ (tir/tor med træner) · Løbe-weekend · 15 uger til Ironman\n\nPROGRAM\n
+ • 90' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 
+ sek. hurtigere).\n• Hovedsæt: 3×15' sweet spot (210–225 W) med 5' he
+ lt let imellem.\n• Resten (ca. 15') og 5' nedkøling i Z2 (135–175 W).
+ \n\nERNÆRING\nVand er nok\, men vil du øve ernæringen\, så tag 30–40
+  g kulhydrat i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (
+ FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 
+ W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W 
+ (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-08-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Løb: 24 km Z2
+DESCRIPTION:Uge 23 af 38 · Opbygning · ca. 11\,0 t i alt inkl. svømning 
+ (tir/tor med træner) · Løbe-weekend · 15 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 24 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nMål: 
+ 40–50 g kulhydrat/t. Tag en gel eller lidt sukkerdrik hver 30–40' fra 
+ ca. 40' inde i løbet\, med vand. Øv det\, du vil bruge på racedagen –
+  løb er sværere for maven end cykling.\n\nZONER\nLøbezoner (foreløbige
+  indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironm
+ an-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-09-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Cykel: 215' Z2 + 20' brick-løb
+DESCRIPTION:Uge 23 af 38 · Opbygning · ca. 11\,0 t i alt inkl. svømning 
+ (tir/tor med træner) · Løbe-weekend · 15 uger til Ironman\n\nPROGRAM\n
+ • 215' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn o
+ g undgå at køre for hårdt – turen skal føles let.\n• Brick: skift 
+ hurtigt til løbesko (under 3 min) og løb 20' i Ironman-pace (6:00–6:15
+ /km) – ikke hurtigere\, selv om det føles let. De første 5' føles ben
+ ene underlige\; det er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 
+ 70 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15–20'. Drik 500
+ –750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca
+ . 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del ma
+ ltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, du 
+ har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes e
+ fter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210
+ –225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-10-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Løb: 6 km Z2
+DESCRIPTION:Uge 24 af 38 · Opbygning · ca. 7\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning + tests · 14 uger til Ironman\n\nPROG
+ RAM\n• Rolig løbetur: 6 km i Z2 (5:40–6:00/km). Du skal kunne føre e
+ n samtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVa
+ nd er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5
+  km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i
+  træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-12-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Cykel: FTP-test (20')
+DESCRIPTION:Uge 24 af 38 · Opbygning · ca. 7\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning + tests · 14 uger til Ironman\n\nPROG
+ RAM\n• Mål: din FTP (≈ 95 % af gennemsnitswatten over 20').\n• Opva
+ rmning (20'): 10' let\, 3×1' hurtigt (høj kadence) med 1' let imellem\, 
+ 5' let.\n• Test: 20' så hårdt og jævnt\, du kan – start kontrollere
+ t\, de sidste 5' kan du give alt. Kadence 90–95 rpm\, sid ned\, ingen sp
+ rints.\n• Nedkøling: 10' let.\n• Brug samme cykel/hometrainer som 9/1
+ 2 (fitnesscyklen)\, så tallene kan sammenlignes.\n• Skriv til Claude: g
+ ennemsnitswatt\, gennemsnits- og maxpuls\, RPE (1–10) og hvordan benene 
+ var.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hv
+ er FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 
+ W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.\n\nZon
+ erne i kalenderen er foreløbige – send resultatet til Claude\, så opda
+ teres de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-15-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Løb: Halvmaraton-test (kontrolleret)
+DESCRIPTION:Uge 24 af 38 · Opbygning · ca. 7\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning + tests · 14 uger til Ironman\n\nPROG
+ RAM\n• Kontrolleret test – ikke et løb: 21\,1 km i jævn fart\, ca. 1
+ 0–15 sek./km langsommere end din 10 km-fart.\n• Brug racedagens sko og
+  tøj\, og øv ernæringen (gel eller drik hver 30–40').\n• Skriv til 
+ Claude: tid\, pulsudvikling\, hvordan maven og benene havde det.\n\nZONER\
+ nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · te
+ mpo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, først
+ e 10 km af maraton 6:15–6:30.\n\nZonerne i kalenderen er foreløbige –
+  send resultatet til Claude\, så opdateres de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-16-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 24 af 38 · Opbygning · ca. 7\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Nedtrapning + tests · 14 uger til Ironman\n\nPROG
+ RAM\n• 120' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen j
+ ævn og undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING
+ \nMål: 70 g kulhydrat/t. Start efter 15–20' og tag lidt hver 15–20'. 
+ Drik 500–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i 
+ vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 
+ 1 del maltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun d
+ et\, du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genbe
+ regnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet 
+ spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85
+ –95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-17-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Løb: 12 km: 6 km Ironman-pace
+DESCRIPTION:Uge 25 af 38 · Specifik · ca. 9\,9 t i alt inkl. svømning (t
+ ir/tor med træner) · Løbe-weekend. Eksamenstid: hold de fire nøglepas 
+ · 13 uger til Ironman\n\nPROGRAM\n• 12 km i alt.\n• Start: 2 km Z2.\n
+ • 6 km i Ironman-pace (6:00–6:15/km): øv at ramme tempoet jævnt og a
+ fslappet – ikke hurtigere.\n• Resten i Z2 som nedkøling.\n\nERNÆRING
+ \nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indt
+ il 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pa
+ ce i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:3
+ 0.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-19-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Cykel: 80' TT-cykel: 3×15' race-watt
+DESCRIPTION:Uge 25 af 38 · Specifik · ca. 9\,9 t i alt inkl. svømning (t
+ ir/tor med træner) · Løbe-weekend. Eksamenstid: hold de fire nøglepas 
+ · 13 uger til Ironman\n\nPROGRAM\n• 80' i alt. Kør på TT-cyklen i aer
+ o-position\, så du vænner dig til udstyret.\n• Opvarmning: 15' Z2 med 
+ et par korte stigninger (3×20 sek. hurtigere).\n• Hovedsæt: 3×15' rac
+ e-watt (155–170 W) med 5' helt let imellem.\n• Resten (ca. 5') og 5' n
+ edkøling i Z2 (135–175 W).\n\nERNÆRING\nVand er nok\, men vil du øve 
+ ernæringen\, så tag 30–40 g kulhydrat i løbet af turen (racedagsprodu
+ ktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter 
+ hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210–22
+ 5 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-22-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Løb: 24 km Z2
+DESCRIPTION:Uge 25 af 38 · Specifik · ca. 9\,9 t i alt inkl. svømning (t
+ ir/tor med træner) · Løbe-weekend. Eksamenstid: hold de fire nøglepas 
+ · 13 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 24 km i Z2 (5:40–
+ 6:00/km). Du skal kunne føre en samtale hele vejen – hold hellere igen 
+ end at presse.\n\nERNÆRING\nMål: 50–60 g kulhydrat/t (op til 70\, hvis
+  maven tåler det). Tag en gel eller lidt sukkerdrik hver 30–40' fra ca.
+  40' inde i løbet\, med vand. Øv det\, du vil bruge på racedagen – l
+ øb er sværere for maven end cykling.\n\nZONER\nLøbezoner (foreløbige i
+ ndtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman
+ -pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–
+ 6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-23-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Cykel: 180' Z2
+DESCRIPTION:Uge 25 af 38 · Specifik · ca. 9\,9 t i alt inkl. svømning (t
+ ir/tor med træner) · Løbe-weekend. Eksamenstid: hold de fire nøglepas 
+ · 13 uger til Ironman\n\nPROGRAM\n• 180' rolig Z2 (135–175 W)\, kaden
+ ce 85–95 rpm. Hold pulsen jævn og undgå at køre for hårdt – turen 
+ skal føles let.\n\nERNÆRING\nMål: 80 g kulhydrat/t (op til 90\, hvis ma
+ ven tåler det). Start efter 15–20' og tag lidt hver 15–20'. Drik 500
+ –750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (ca
+ . 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del ma
+ ltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, du 
+ har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes e
+ fter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 210
+ –225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-24-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 26 af 38 · Specifik · ca. 10\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-weekend · 12 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand e
+ r nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-
+ testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-26-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Cykel: 80': 3×15' race-watt (TT)
+DESCRIPTION:Uge 26 af 38 · Specifik · ca. 10\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-weekend · 12 uger til Ironman\n\nPROGRAM\n
+ • 80' i alt. Kør på TT-cyklen i aero-position\, så du vænner dig til
+  udstyret.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek.
+  hurtigere).\n• Hovedsæt: 3×15' race-watt (155–170 W) med 5' helt le
+ t imellem.\n• Resten (ca. 5') og 5' nedkøling i Z2 (135–175 W).\n\nER
+ NÆRING\nVand er nok\, men vil du øve ernæringen\, så tag 30–40 g kul
+ hydrat i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 23
+ 8 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · t
+ empo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65–
+ 72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-29-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Løb: 16 km Z2
+DESCRIPTION:Uge 26 af 38 · Specifik · ca. 10\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-weekend · 12 uger til Ironman\n\nPROGRAM\n
+ • Rolig løbetur: 16 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nMål: 
+ 50–60 g kulhydrat/t (op til 70\, hvis maven tåler det). Tag en gel elle
+ r lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbet\, med vand. Øv 
+ det\, du vil bruge på racedagen – løb er sværere for maven end cyklin
+ g.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6
+ :00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · race
+ dag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-30-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Cykel: 225': 2×60' race-watt + 20' brick
+DESCRIPTION:Uge 26 af 38 · Specifik · ca. 10\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-weekend · 12 uger til Ironman\n\nPROGRAM\n
+ • 225' i alt: ca. 40' Z2 først\, derefter 2×60' race-watt (155–170 W
+ ) med 10' Z2 imellem\, og de sidste ca. 55' Z2.\n• Hold watten jævn i b
+ lokkene (ikke over 72 % af FTP) – det er her\, du træner at holde racet
+ empoet\, når du er træt.\n• Brick: skift hurtigt til løbesko (under 3
+  min) og løb 20' i Ironman-pace (6:00–6:15/km) – ikke hurtigere\, sel
+ v om det føles let. De første 5' føles benene underlige\; det er normal
+ t. Korte\, lette skridt.\n\nERNÆRING\nMål: 80 g kulhydrat/t (op til 90\,
+  hvis maven tåler det). Start efter 15–20' og tag lidt hver 15–20'. D
+ rik 500–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i v
+ and (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1
+  del maltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun de
+ t\, du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genber
+ egnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet s
+ pot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–
+ 95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-05-31-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Løb: 12 km: 6 km Ironman-pace
+DESCRIPTION:Uge 27 af 38 · Specifik · ca. 10\,1 t i alt inkl. svømning (
+ tir/tor med træner) · 11 uger til Ironman\n\nPROGRAM\n• 12 km i alt.\n
+ • Start: 2 km Z2.\n• 6 km i Ironman-pace (6:00–6:15/km): øv at ramm
+ e tempoet jævnt og afslappet – ikke hurtigere.\n• Resten i Z2 som ned
+ køling.\n\nERNÆRING\nVand er nok på så kort et løb.\n\nZONER\nLøbezo
+ ner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15
+ –5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 km 
+ af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-02-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Cykel: 80': 3×15' race-watt (TT)
+DESCRIPTION:Uge 27 af 38 · Specifik · ca. 10\,1 t i alt inkl. svømning (
+ tir/tor med træner) · 11 uger til Ironman\n\nPROGRAM\n• 80' i alt. Kø
+ r på TT-cyklen i aero-position\, så du vænner dig til udstyret.\n• Op
+ varmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtigere).\n• 
+ Hovedsæt: 3×15' race-watt (155–170 W) med 5' helt let imellem.\n• Re
+ sten (ca. 5') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVand er n
+ ok\, men vil du øve ernæringen\, så tag 30–40 g kulhydrat i løbet af
+  turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-05-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Løb: 20 km Z2
+DESCRIPTION:Uge 27 af 38 · Specifik · ca. 10\,1 t i alt inkl. svømning (
+ tir/tor med træner) · 11 uger til Ironman\n\nPROGRAM\n• Rolig løbetur
+ : 20 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen 
+ – hold hellere igen end at presse.\n\nERNÆRING\nMål: 50–60 g kulhydr
+ at/t (op til 70\, hvis maven tåler det). Tag en gel eller lidt sukkerdrik
+  hver 30–40' fra ca. 40' inde i løbet\, med vand. Øv det\, du vil brug
+ e på racedagen – løb er sværere for maven end cykling.\n\nZONER\nLøb
+ ezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5
+ :15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, første 10 
+ km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-06-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Cykel: 195' Z2 + 20' brick-løb
+DESCRIPTION:Uge 27 af 38 · Specifik · ca. 10\,1 t i alt inkl. svømning (
+ tir/tor med træner) · 11 uger til Ironman\n\nPROGRAM\n• 195' rolig Z2 
+ (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn og undgå at køre 
+ for hårdt – turen skal føles let.\n• Brick: skift hurtigt til løbes
+ ko (under 3 min) og løb 20' i Ironman-pace (6:00–6:15/km) – ikke hurt
+ igere\, selv om det føles let. De første 5' føles benene underlige\; de
+ t er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 80 g kulhydrat/t (
+ op til 90\, hvis maven tåler det). Start efter 15–20' og tag lidt hver 
+ 15–20'. Drik 500–750 ml/t (knivspids salt pr. 500 ml). Billige kilder:
+  sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele s
+ ukker med 1 del maltodextrin)\, banan\, hvidt brød med marmelade\, gels. 
+ Brug kun det\, du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig
+  – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W
+  · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Ka
+ dence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-07-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Uge 28 af 38 · Specifik · ca. 7\,7 t i alt inkl. svømning (t
+ ir/tor med træner) · Nedtrapning. Første åbent vand · 10 uger til Iro
+ nman\n\nPROGRAM\n• Rolig løbetur: 8 km i Z2 (5:40–6:00/km). Du skal k
+ unne føre en samtale hele vejen – hold hellere igen end at presse.\n\nE
+ RNÆRING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløb
+ ige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ir
+ onman-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:
+ 15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-09-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Cykel: 60' Z2
+DESCRIPTION:Uge 28 af 38 · Specifik · ca. 7\,7 t i alt inkl. svømning (t
+ ir/tor med træner) · Nedtrapning. Første åbent vand · 10 uger til Iro
+ nman\n\nPROGRAM\n• 60' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hol
+ d pulsen jævn og undgå at køre for hårdt – turen skal føles let.\n\
+ nERNÆRING\nVand er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238
+  W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · te
+ mpo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65–7
+ 2 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-12-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Løb: 14 km Z2
+DESCRIPTION:Uge 28 af 38 · Specifik · ca. 7\,7 t i alt inkl. svømning (t
+ ir/tor med træner) · Nedtrapning. Første åbent vand · 10 uger til Iro
+ nman\n\nPROGRAM\n• Rolig løbetur: 14 km i Z2 (5:40–6:00/km). Du skal 
+ kunne føre en samtale hele vejen – hold hellere igen end at presse.\n\n
+ ERNÆRING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (forelø
+ bige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · I
+ ronman-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6
+ :15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-13-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Cykel: 150' Z2
+DESCRIPTION:Uge 28 af 38 · Specifik · ca. 7\,7 t i alt inkl. svømning (t
+ ir/tor med træner) · Nedtrapning. Første åbent vand · 10 uger til Iro
+ nman\n\nPROGRAM\n• 150' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Ho
+ ld pulsen jævn og undgå at køre for hårdt – turen skal føles let.\n
+ \nERNÆRING\nMål: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). S
+ tart efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivsp
+ ids salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr.
+  500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan
+ \, hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONE
+ R\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test)
+ : Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-wa
+ tt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-14-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Løb: 12 km: 8 km Ironman-pace
+DESCRIPTION:Uge 29 af 38 · Specifik · ca. 12\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Kombineret peak før studentertid · 9 uger til Ir
+ onman\n\nPROGRAM\n• 12 km i alt.\n• Start: 2 km Z2.\n• 8 km i Ironma
+ n-pace (6:00–6:15/km): øv at ramme tempoet jævnt og afslappet – ikke
+  hurtigere.\n• Resten i Z2 som nedkøling.\n\nERNÆRING\nVand er nok på
+  så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23
+ /1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:0
+ 0–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-16-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Cykel: 90': 3×20' race-watt (TT)
+DESCRIPTION:Uge 29 af 38 · Specifik · ca. 12\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Kombineret peak før studentertid · 9 uger til Ir
+ onman\n\nPROGRAM\n• 90' i alt. Kør på TT-cyklen i aero-position\, så 
+ du vænner dig til udstyret.\n• Opvarmning: 15' Z2 med et par korte stig
+ ninger (3×20 sek. hurtigere).\n• Hovedsæt: 3×20' race-watt (155–170
+  W) med 5' helt let imellem.\n• Nedkøling: 5' let.\n\nERNÆRING\nVand e
+ r nok\, men vil du øve ernæringen\, så tag 30–40 g kulhydrat i løbet
+  af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbi
+ g – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 
+ W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). K
+ adence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-19-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Løb: 22 km Z2
+DESCRIPTION:Uge 29 af 38 · Specifik · ca. 12\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Kombineret peak før studentertid · 9 uger til Ir
+ onman\n\nPROGRAM\n• Rolig løbetur: 22 km i Z2 (5:40–6:00/km). Du skal
+  kunne føre en samtale hele vejen – hold hellere igen end at presse.\n\
+ nERNÆRING\nMål: 50–60 g kulhydrat/t (op til 70\, hvis maven tåler det
+ ). Tag en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbe
+ t\, med vand. Øv det\, du vil bruge på racedagen – løb er sværere fo
+ r maven end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-20-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Cykel: 300': 2×60' race-watt + 20' brick
+DESCRIPTION:Uge 29 af 38 · Specifik · ca. 12\,2 t i alt inkl. svømning (
+ tir/tor med træner) · Kombineret peak før studentertid · 9 uger til Ir
+ onman\n\nPROGRAM\n• 300' i alt: ca. 70' Z2 først\, derefter 2×60' race
+ -watt (155–170 W) med 10' Z2 imellem\, og de sidste ca. 100' Z2.\n• Ho
+ ld watten jævn i blokkene (ikke over 72 % af FTP) – det er her\, du tr
+ æner at holde racetempoet\, når du er træt.\n• Brick: skift hurtigt t
+ il løbesko (under 3 min) og løb 20' i Ironman-pace (6:00–6:15/km) – 
+ ikke hurtigere\, selv om det føles let. De første 5' føles benene under
+ lige\; det er normalt. Korte\, lette skridt.\n\nERNÆRING\nMål: 80 g kulh
+ ydrat/t (op til 90\, hvis maven tåler det). Start efter 15–20' og tag l
+ idt hver 15–20'. Drik 500–750 ml/t (knivspids salt pr. 500 ml). Billig
+ e kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes
+  2 dele sukker med 1 del maltodextrin)\, banan\, hvidt brød med marmelade
+ \, gels. Brug kun det\, du har testet.\n\nZONER\nCykelzoner (FTP 238 W\, f
+ oreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 18
+ 0–205 W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af
+  FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-21-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Løb: 12 km: 8 km Ironman-pace
+DESCRIPTION:Uge 30 af 38 · Specifik · ca. 7\,4 t i alt inkl. svømning (t
+ ir/tor med træner) · Let fra torsdag 24/6 (student) · 8 uger til Ironma
+ n\n\nPROGRAM\n• 12 km i alt.\n• Start: 2 km Z2.\n• 8 km i Ironman-pa
+ ce (6:00–6:15/km): øv at ramme tempoet jævnt og afslappet – ikke hur
+ tigere.\n• Resten i Z2 som nedkøling.\n\nERNÆRING\nVand er nok på så
+  kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1):
+  Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–
+ 6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-23-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Cykel: 90': 3×20' race-watt (TT)
+DESCRIPTION:Uge 30 af 38 · Specifik · ca. 7\,4 t i alt inkl. svømning (t
+ ir/tor med træner) · Let fra torsdag 24/6 (student) · 8 uger til Ironma
+ n\n\nPROGRAM\n• 90' i alt. Kør på TT-cyklen i aero-position\, så du v
+ ænner dig til udstyret.\n• Opvarmning: 15' Z2 med et par korte stigning
+ er (3×20 sek. hurtigere).\n• Hovedsæt: 3×20' race-watt (155–170 W) 
+ med 5' helt let imellem.\n• Nedkøling: 5' let.\n\nERNÆRING\nVand er no
+ k\, men vil du øve ernæringen\, så tag 30–40 g kulhydrat i løbet af 
+ turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig 
+ – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W 
+ · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kad
+ ence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-26-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 30 af 38 · Specifik · ca. 7\,4 t i alt inkl. svømning (t
+ ir/tor med træner) · Let fra torsdag 24/6 (student) · 8 uger til Ironma
+ n\n\nPROGRAM\n• Rolig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kun
+ ne føre en samtale hele vejen – hold hellere igen end at presse.\n\nERN
+ ÆRING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbig
+ e indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Iron
+ man-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-27-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 30 af 38 · Specifik · ca. 7\,4 t i alt inkl. svømning (t
+ ir/tor med træner) · Let fra torsdag 24/6 (student) · 8 uger til Ironma
+ n\n\nPROGRAM\n• 120' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold 
+ pulsen jævn og undgå at køre for hårdt – turen skal føles let.\n\nE
+ RNÆRING\nMål: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). Star
+ t efter 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids
+  salt pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 50
+ 0 ml\; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, 
+ hvidt brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\n
+ Cykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z
+ 2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 
+ 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-28-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Uge 31 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) · 7 uger til Ironman\n\nPROGRAM\
+ n• Rolig løbetur: 8 km i Z2 (5:40–6:00/km). Du skal kunne føre en sa
+ mtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand e
+ r nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-
+ testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-06-30-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Cykel: 75': 3×10' tempo
+DESCRIPTION:Uge 31 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) · 7 uger til Ironman\n\nPROGRAM\
+ n• 75' i alt.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20
+  sek. hurtigere).\n• Hovedsæt: 3×10' tempo (180–205 W) med 4' helt l
+ et imellem.\n• Resten (ca. 17') og 5' nedkøling i Z2 (135–175 W).\n\n
+ ERNÆRING\nVand er nok\, men vil du øve ernæringen\, så tag 30–40 g k
+ ulhydrat i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 
+ 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W ·
+  tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65
+ –72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-03-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 31 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) · 7 uger til Ironman\n\nPROGRAM\
+ n• Rolig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en s
+ amtale hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand 
+ er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km
+ -testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i tr
+ æning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-04-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 31 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) · 7 uger til Ironman\n\nPROGRAM\
+ n• 120' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pulsen jævn 
+ og undgå at køre for hårdt – turen skal føles let.\n\nERNÆRING\nMå
+ l: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). Start efter 15–
+ 20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt pr. 500
+  ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fra 60
+  g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt brød m
+ ed marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykelzoner (F
+ TP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W
+  · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (
+ 65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-05-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Løb: 8 km Z2
+DESCRIPTION:Uge 32 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) + FTP-test. Kan rykkes til ons 14
+ /7 · 6 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 8 km i Z2 (5:40
+ –6:00/km). Du skal kunne føre en samtale hele vejen – hold hellere ig
+ en end at presse.\n\nERNÆRING\nVand er nok på så kort et løb.\n\nZONER
+ \nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · t
+ empo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, førs
+ te 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-07-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Cykel: FTP-test (20')
+DESCRIPTION:Uge 32 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) + FTP-test. Kan rykkes til ons 14
+ /7 · 6 uger til Ironman\n\nPROGRAM\n• Mål: din FTP (≈ 95 % af gennem
+ snitswatten over 20').\n• Opvarmning (20'): 10' let\, 3×1' hurtigt (hø
+ j kadence) med 1' let imellem\, 5' let.\n• Test: 20' så hårdt og jævn
+ t\, du kan – start kontrolleret\, de sidste 5' kan du give alt. Kadence 
+ 90–95 rpm\, sid ned\, ingen sprints.\n• Nedkøling: 10' let.\n• Brug
+  samme cykel/hometrainer som 9/12 (fitnesscyklen)\, så tallene kan sammen
+ lignes.\n• Skriv til Claude: gennemsnitswatt\, gennemsnits- og maxpuls\,
+  RPE (1–10) og hvordan benene var.\n\n➜ Kan rykkes til onsdag 14/7\, h
+ vis ugen er for presset.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – 
+ genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · s
+ weet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence
+  85–95 rpm.\n\nZonerne i kalenderen er foreløbige – send resultatet t
+ il Claude\, så opdateres de.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-10-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 32 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) + FTP-test. Kan rykkes til ons 14
+ /7 · 6 uger til Ironman\n\nPROGRAM\n• Rolig løbetur: 12 km i Z2 (5:40
+ –6:00/km). Du skal kunne føre en samtale hele vejen – hold hellere ig
+ en end at presse.\n\nERNÆRING\nVand er nok på så kort et løb.\n\nZONER
+ \nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · t
+ empo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag\, førs
+ te 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-11-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Cykel: 120' Z2
+DESCRIPTION:Uge 32 af 38 · Specifik · ca. 6\,2 t i alt inkl. svømning (t
+ ir/tor med træner) · Let uge (student) + FTP-test. Kan rykkes til ons 14
+ /7 · 6 uger til Ironman\n\nPROGRAM\n• 120' rolig Z2 (135–175 W)\, kad
+ ence 85–95 rpm. Hold pulsen jævn og undgå at køre for hårdt – ture
+ n skal føles let.\n\nERNÆRING\nMål: 80 g kulhydrat/t (op til 90\, hvis 
+ maven tåler det). Start efter 15–20' og tag lidt hver 15–20'. Drik 50
+ 0–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (c
+ a. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del m
+ altodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, du
+  har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes 
+ efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 21
+ 0–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-12-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Løb: 12 km: 6 km Ironman-pace
+DESCRIPTION:Uge 33 af 38 · Specifik · ca. 11\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Genopbygning og langt løb · 5 uger til Ironman\n
+ \nPROGRAM\n• 12 km i alt.\n• Start: 2 km Z2.\n• 6 km i Ironman-pace 
+ (6:00–6:15/km): øv at ramme tempoet jævnt og afslappet – ikke hurtig
+ ere.\n• Resten i Z2 som nedkøling.\n\nERNÆRING\nVand er nok på så ko
+ rt et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2
+  5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:1
+ 5 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-14-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Cykel: 90': 3×20' race-watt (TT)
+DESCRIPTION:Uge 33 af 38 · Specifik · ca. 11\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Genopbygning og langt løb · 5 uger til Ironman\n
+ \nPROGRAM\n• 90' i alt. Kør på TT-cyklen i aero-position\, så du væn
+ ner dig til udstyret.\n• Opvarmning: 15' Z2 med et par korte stigninger 
+ (3×20 sek. hurtigere).\n• Hovedsæt: 3×20' race-watt (155–170 W) med
+  5' helt let imellem.\n• Nedkøling: 5' let.\n\nERNÆRING\nVand er nok\,
+  men vil du øve ernæringen\, så tag 30–40 g kulhydrat i løbet af tur
+ en (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – g
+ enberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sw
+ eet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 
+ 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-17-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Løb: 26 km Z2
+DESCRIPTION:Uge 33 af 38 · Specifik · ca. 11\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Genopbygning og langt løb · 5 uger til Ironman\n
+ \nPROGRAM\n• Rolig løbetur: 26 km i Z2 (5:40–6:00/km). Du skal kunne 
+ føre en samtale hele vejen – hold hellere igen end at presse.\n\nERNÆR
+ ING\nMål: 50–60 g kulhydrat/t (op til 70\, hvis maven tåler det). Tag 
+ en gel eller lidt sukkerdrik hver 30–40' fra ca. 40' inde i løbet\, med
+  vand. Øv det\, du vil bruge på racedagen – løb er sværere for maven
+  end cykling.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): 
+ Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6
+ :15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-18-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Cykel: 250' Z2 + 20' brick-løb
+DESCRIPTION:Uge 33 af 38 · Specifik · ca. 11\,8 t i alt inkl. svømning (
+ tir/tor med træner) · Genopbygning og langt løb · 5 uger til Ironman\n
+ \nPROGRAM\n• 250' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold pul
+ sen jævn og undgå at køre for hårdt – turen skal føles let.\n• Br
+ ick: skift hurtigt til løbesko (under 3 min) og løb 20' i Ironman-pace (
+ 6:00–6:15/km) – ikke hurtigere\, selv om det føles let. De første 5'
+  føles benene underlige\; det er normalt. Korte\, lette skridt.\n\nERNÆR
+ ING\nMål: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). Start eft
+ er 15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt
+  pr. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\
+ ; fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt
+  brød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykel
+ zoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-19-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 34 af 38 · Specifik · ca. 12\,1 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-peak · 4 uger til Ironman\n\nPROGRAM\n• R
+ olig løbetur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale
+  hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er nok
+  på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-teste
+ n 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning
+  6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-21-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Cykel: 90': 2×30' race-watt (TT)
+DESCRIPTION:Uge 34 af 38 · Specifik · ca. 12\,1 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-peak · 4 uger til Ironman\n\nPROGRAM\n• 9
+ 0' i alt. Kør på TT-cyklen i aero-position\, så du vænner dig til udst
+ yret.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurt
+ igere).\n• Hovedsæt: 2×30' race-watt (155–170 W) med 5' helt let ime
+ llem.\n• Resten (ca. 5') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRI
+ NG\nVand er nok\, men vil du øve ernæringen\, så tag 30–40 g kulhydra
+ t i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W\,
+  foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 
+ 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % 
+ af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-24-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Løb: 14 km Z2
+DESCRIPTION:Uge 34 af 38 · Specifik · ca. 12\,1 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-peak · 4 uger til Ironman\n\nPROGRAM\n• R
+ olig løbetur: 14 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale
+  hele vejen – hold hellere igen end at presse.\n\nERNÆRING\nVand er nok
+  på så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-teste
+ n 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning
+  6:00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-25-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Cykel: 330': 3×70' race-watt + 30' brick
+DESCRIPTION:Uge 34 af 38 · Specifik · ca. 12\,1 t i alt inkl. svømning (
+ tir/tor med træner) · Cykel-peak · 4 uger til Ironman\n\nPROGRAM\n• 3
+ 30' i alt: ca. 40' Z2 først\, derefter 3×70' race-watt (155–170 W) med
+  10' Z2 imellem\, og de sidste ca. 60' Z2.\n• Hold watten jævn i blokke
+ ne (ikke over 72 % af FTP) – det er her\, du træner at holde racetempoe
+ t\, når du er træt.\n• Brick: skift hurtigt til løbesko (under 3 min)
+  og løb 30' i Ironman-pace (6:00–6:15/km) – ikke hurtigere\, selv om 
+ det føles let. De første 5' føles benene underlige\; det er normalt. Ko
+ rte\, lette skridt.\n\nERNÆRING\nMål: 80 g kulhydrat/t (op til 90\, hvis
+  maven tåler det). Start efter 15–20' og tag lidt hver 15–20'. Drik 5
+ 00–750 ml/t (knivspids salt pr. 500 ml). Billige kilder: sukker i vand (
+ ca. 3 spsk = 40 g pr. 500 ml\; fra 60 g/t blandes 2 dele sukker med 1 del 
+ maltodextrin)\, banan\, hvidt brød med marmelade\, gels. Brug kun det\, d
+ u har testet.\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes
+  efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 2
+ 10–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rp
+ m.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-26-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Løb: 12 km: 6 km Ironman-pace
+DESCRIPTION:Uge 35 af 38 · Specifik · ca. 9\,6 t i alt inkl. svømning (t
+ ir/tor med træner) · Generalprøve flyttet til lørdag 31/7. Sidste stor
+ e pas · 3 uger til Ironman\n\nPROGRAM\n• 12 km i alt.\n• Start: 2 km 
+ Z2.\n• 6 km i Ironman-pace (6:00–6:15/km): øv at ramme tempoet jævnt
+  og afslappet – ikke hurtigere.\n• Resten i Z2 som nedkøling.\n\nERN
+ ÆRING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbig
+ e indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Iron
+ man-pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15
+ –6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-28-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Cykel: 90': 3×15' race-watt (TT)
+DESCRIPTION:Uge 35 af 38 · Specifik · ca. 9\,6 t i alt inkl. svømning (t
+ ir/tor med træner) · Generalprøve flyttet til lørdag 31/7. Sidste stor
+ e pas · 3 uger til Ironman\n\nPROGRAM\n• 90' i alt. Kør på TT-cyklen 
+ i aero-position\, så du vænner dig til udstyret.\n• Opvarmning: 15' Z2
+  med et par korte stigninger (3×20 sek. hurtigere).\n• Hovedsæt: 3×15
+ ' race-watt (155–170 W) med 5' helt let imellem.\n• Resten (ca. 15') o
+ g 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\nVand er nok\, men vil du
+  øve ernæringen\, så tag 30–40 g kulhydrat i løbet af turen (racedag
+ sproduktet).\n\nZONER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes 
+ efter hver FTP-test): Z2 135–175 W · tempo 180–205 W · sweet spot 21
+ 0–225 W · race-watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-07-31-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Cykel: 255': 2×60' race-watt + 40' brick-løb (generalprøve)
+DESCRIPTION:Uge 35 af 38 · Specifik · ca. 9\,6 t i alt inkl. svømning (t
+ ir/tor med træner) · Generalprøve flyttet til lørdag 31/7. Sidste stor
+ e pas · 3 uger til Ironman\n\nPROGRAM\n• 255' i alt: ca. 50' Z2 først\
+ , derefter 2×60' race-watt (155–170 W) med 10' Z2 imellem\, og de sidst
+ e ca. 75' Z2.\n• Hold watten jævn i blokkene (ikke over 72 % af FTP) 
+ – det er her\, du træner at holde racetempoet\, når du er træt.\n• 
+ Brick: skift hurtigt til løbesko (under 3 min) og løb 40' i Ironman-pace
+  (6:00–6:15/km) – ikke hurtigere\, selv om det føles let. De første 
+ 5' føles benene underlige\; det er normalt. Korte\, lette skridt.\n\n➜ 
+ GENERALPRØVE: kør præcis som på racedagen – samme cykel og udstyr\, 
+ samme tøj\, samme ernæring og tidspunkter\, samme morgenmad.\n\nERNÆRIN
+ G\nMål: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). Start efter
+  15–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt p
+ r. 500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; 
+ fra 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt b
+ rød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykelzo
+ ner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-02-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Løb: 8 km: 4 km Ironman-pace
+DESCRIPTION:Uge 36 af 38 · Taper · ca. 5\,3 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 1. Let uge (1.–8. aug) · 2 uger til Ironman\n
+ \nPROGRAM\n• 8 km i alt.\n• Start: 2 km Z2.\n• 4 km i Ironman-pace (
+ 6:00–6:15/km): øv at ramme tempoet jævnt og afslappet – ikke hurtige
+ re.\n• Resten i Z2 som nedkøling.\n\nERNÆRING\nVand er nok på så kor
+ t et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 
+ 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15
+  · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-04-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Cykel: 60': 3×10' race-watt
+DESCRIPTION:Uge 36 af 38 · Taper · ca. 5\,3 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 1. Let uge (1.–8. aug) · 2 uger til Ironman\n
+ \nPROGRAM\n• 60' i alt.\n• Opvarmning: 10' Z2 med et par korte stignin
+ ger (3×20 sek. hurtigere).\n• Hovedsæt: 3×10' race-watt (155–170 W)
+  med 4' helt let imellem.\n• Resten (ca. 7') og 5' nedkøling i Z2 (135
+ –175 W).\n\nERNÆRING\nVand er nok på så kort en tur.\n\nZONER\nCykelz
+ oner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135
+ –175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155
+ –170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-07-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Løb: 10 km Z2
+DESCRIPTION:Uge 36 af 38 · Taper · ca. 5\,3 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 1. Let uge (1.–8. aug) · 2 uger til Ironman\n
+ \nPROGRAM\n• Rolig løbetur: 10 km i Z2 (5:40–6:00/km). Du skal kunne 
+ føre en samtale hele vejen – hold hellere igen end at presse.\n\nERNÆR
+ ING\nVand er nok på så kort et løb.\n\nZONER\nLøbezoner (foreløbige i
+ ndtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman
+ -pace i træning 6:00–6:15 · racedag\, første 10 km af maraton 6:15–
+ 6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-08-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Cykel: 90' Z2
+DESCRIPTION:Uge 36 af 38 · Taper · ca. 5\,3 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 1. Let uge (1.–8. aug) · 2 uger til Ironman\n
+ \nPROGRAM\n• 90' rolig Z2 (135–175 W)\, kadence 85–95 rpm. Hold puls
+ en jævn og undgå at køre for hårdt – turen skal føles let.\n\nERNÆ
+ RING\nVand er nok\, men vil du øve ernæringen\, så tag 30–40 g kulhyd
+ rat i løbet af turen (racedagsproduktet).\n\nZONER\nCykelzoner (FTP 238 W
+ \, foreløbig – genberegnes efter hver FTP-test): Z2 135–175 W · temp
+ o 180–205 W · sweet spot 210–225 W · race-watt 155–170 W (65–72 
+ % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-09-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Løb: 8 km Z2 + 4 strides
+DESCRIPTION:Uge 37 af 38 · Taper · ca. 6\,4 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 2 · 1 uge til Ironman\n\nPROGRAM\n• Rolig lø
+ betur: 8 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vej
+ en – hold hellere igen end at presse.\n• Til sidst 4 strides: ca. 20 s
+ ek. glidende acceleration til omkring 5 km-fart (ikke sprint)\, 60 sek. ga
+ ng/jog imellem. Skal føles let og afslappet.\n\nERNÆRING\nVand er nok p
+ å så kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 
+ 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6
+ :00–6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-11-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Cykel: 60': 3×8' race-watt
+DESCRIPTION:Uge 37 af 38 · Taper · ca. 6\,4 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 2 · 1 uge til Ironman\n\nPROGRAM\n• 60' i alt
+ .\n• Opvarmning: 10' Z2 med et par korte stigninger (3×20 sek. hurtiger
+ e).\n• Hovedsæt: 3×8' race-watt (155–170 W) med 4' helt let imellem.
+ \n• Resten (ca. 13') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\n
+ Vand er nok på så kort en tur.\n\nZONER\nCykelzoner (FTP 238 W\, forelø
+ big – genberegnes efter hver FTP-test): Z2 135–175 W · tempo 180–20
+ 5 W · sweet spot 210–225 W · race-watt 155–170 W (65–72 % af FTP).
+  Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-14-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Løb: 12 km Z2
+DESCRIPTION:Uge 37 af 38 · Taper · ca. 6\,4 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 2 · 1 uge til Ironman\n\nPROGRAM\n• Rolig lø
+ betur: 12 km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele ve
+ jen – hold hellere igen end at presse.\n\nERNÆRING\nVand er nok på så
+  kort et løb.\n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1):
+  Z2 5:40–6:00/km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–
+ 6:15 · racedag\, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-15-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Cykel: 105': 3×5' race-watt
+DESCRIPTION:Uge 37 af 38 · Taper · ca. 6\,4 t i alt inkl. svømning (tir/
+ tor med træner) · Taper 2 · 1 uge til Ironman\n\nPROGRAM\n• 105' i al
+ t.\n• Opvarmning: 15' Z2 med et par korte stigninger (3×20 sek. hurtige
+ re).\n• Hovedsæt: 3×5' race-watt (155–170 W) med 4' helt let imellem
+ .\n• Resten (ca. 62') og 5' nedkøling i Z2 (135–175 W).\n\nERNÆRING\
+ nMål: 80 g kulhydrat/t (op til 90\, hvis maven tåler det). Start efter 1
+ 5–20' og tag lidt hver 15–20'. Drik 500–750 ml/t (knivspids salt pr.
+  500 ml). Billige kilder: sukker i vand (ca. 3 spsk = 40 g pr. 500 ml\; fr
+ a 60 g/t blandes 2 dele sukker med 1 del maltodextrin)\, banan\, hvidt br
+ ød med marmelade\, gels. Brug kun det\, du har testet.\n\nZONER\nCykelzon
+ er (FTP 238 W\, foreløbig – genberegnes efter hver FTP-test): Z2 135–
+ 175 W · tempo 180–205 W · sweet spot 210–225 W · race-watt 155–17
+ 0 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-16-run@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Løb: 6 km Z2 + 4 strides
+DESCRIPTION:Uge 38 af 38 · Taper · ca. 2\,5 t i alt inkl. svømning (tir/
+ tor med træner) · Løbsuge\n\nPROGRAM\n• Rolig løbetur: 6 km i Z2 (5:
+ 40–6:00/km). Du skal kunne føre en samtale hele vejen – hold hellere 
+ igen end at presse.\n• Til sidst 4 strides: ca. 20 sek. glidende acceler
+ ation til omkring 5 km-fart (ikke sprint)\, 60 sek. gang/jog imellem. Skal
+  føles let og afslappet.\n\nERNÆRING\nVand er nok på så kort et løb.\
+ n\nZONER\nLøbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00
+ /km · tempo 5:15–5:30 · Ironman-pace i træning 6:00–6:15 · racedag
+ \, første 10 km af maraton 6:15–6:30.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-18-bike@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Cykel: 40' let + 3×3' race-watt
+DESCRIPTION:Uge 38 af 38 · Taper · ca. 2\,5 t i alt inkl. svømning (tir/
+ tor med træner) · Løbsuge\n\nPROGRAM\n• 40' i alt\, helt let. 3×3' r
+ ace-watt (155–170 W) med 3' let imellem – bare for at holde følelsen 
+ i gang\, ikke hårdt.\n\nERNÆRING\nVand er nok på så kort en tur.\n\nZO
+ NER\nCykelzoner (FTP 238 W\, foreløbig – genberegnes efter hver FTP-tes
+ t): Z2 135–175 W · tempo 180–205 W · sweet spot 210–225 W · race-
+ watt 155–170 W (65–72 % af FTP). Kadence 85–95 rpm.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-21-act@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Aktivering: 10' jog + 15' cykel
+DESCRIPTION:Uge 38 af 38 · Taper · ca. 2\,5 t i alt inkl. svømning (tir/
+ tor med træner) · Løbsuge\n\nPROGRAM\n• 10' let jog + 15' let cykel m
+ ed 3×30 sek. lidt hurtigere for at vække benene. Ikke mere – du skal v
+ ære frisk i morgen.\n• Cykel og poser afleveres: tjek athlete guide for
+  tider og regler.\n• Spis kulhydratrigt (pasta/ris)\, drik jævnt\, tidl
+ ig sengetid. Ingen nye produkter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ironman-kalmar-2027-08-22-race@ironman-plan
+DTSTAMP:20261221T202035Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:IRONMAN KALMAR
+DESCRIPTION:Uge 38 af 38 · Taper · ca. 2\,5 t i alt inkl. svømning (tir/
+ tor med træner) · Løbsuge\n\nPROGRAM\n• Mål: gennemfør\, nyd det og
+  hold tilbage i starten. Skøn (dec 2026): ca. 11:50 (spænd 11:20–12:30
+ ).\n• Svømning: forvent ca. 1:15. Start roligt\, find gode fødder\, ta
+ g det ikke for hårdt.\n• Cykel: race-watt = 65–68 % af din seneste FT
+ P (nedre halvdel af 65–72 %)\; kadence 85–95 rpm\; hold watten jævn 
+ – ingen spurter. Spis/drik fra de første 15 min.\n• Løb: de første 
+ 10 km i 6:15–6:30/km\, selv om det føles for let. Gå gennem depoterne\
+ , hvis du har brug for det.\n• Affald kun i affaldszonerne ved depoterne
+ .\n\nERNÆRING\nCykel: 80 g kulhydrat/t (op til 90\, hvis trænet) · Løb
+ : 50–60 g/t (op til 70) · drik 500–750 ml/t med salt. Brug kun produk
+ ter\, du har trænet med. Medbring dine egne gels.\n\nTjek starttidspunkt 
+ og regler i athlete guide.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
