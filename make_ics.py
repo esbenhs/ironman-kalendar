@@ -250,7 +250,19 @@ for i, d in enumerate(rows, start=1):
             "Tjek starttidspunkt og regler i athlete guide."))
     else:
         sk = d.get('sat_kind', 'Løb')
-        if sk == "Cykel":
+        if i == 4:   # juleaften: svømmehal lukket, lørdagens lange tur løbes torsdag som rolig halvmaraton
+            thu = mon + dt.timedelta(days=3)
+            add(thu, "run", "Løb: rolig halvmaraton (21,1 km)", compose(
+                f"Uge 4 af 38 · {d['phase']} · ca. {dk(d['hours'])} t i alt inkl. tirsdagens svømning · Erstatter svømning (hallen er lukket) og lørdagens løb",
+                ["Km 1-5: 6:00-6:10/km. Skal føles for let.",
+                 "Km 6-16: 5:50-6:00/km i Z2. Du skal kunne føre en samtale.",
+                 "Km 17-21: hold farten. Kun hvis alt føles godt, må du gå ned mod 5:40/km.",
+                 "Forventet tid: ca. 2:03-2:07. Det er en lang rolig tur, ikke en test.",
+                 "Stop eller gå hjem ved skarp smerte, eller hvis du begynder at halte. Læg gerne ruten, så du kan korte af ved 15 km."],
+                "Let morgenmad 1-2 timer før (fx hvidt brød med marmelade). Undervejs 20-30 g kulhydrat/t, fx en banan efter ca. 45 min og sukkervand resten af vejen. Drik lidt hver 20. min.",
+                RUN_ZONES, tail="Skriv til Claude: tid, gennemsnitspuls, og hvordan ben og mave havde det."))
+            add(sat, "rest", "Hvile (efter halvmaraton)", "Intet løb i dag: den lange tur blev løbet torsdag. En gåtur på 20-30 min er fint.")
+        elif sk == "Cykel":
             add(sat, "bike", f"Cykel: {d['sat_txt']}", bike_event(i, d, sat, d['sat_txt'], True))
         else:
             prog, mins = run_program(d['sat_txt'], i)

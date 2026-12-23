@@ -14,7 +14,7 @@ B1, B2, OP, SP, TP = "Basis 1", "Basis 2", "Opbygning", "Specifik", "Taper"
 w(8,  "8 km Z2",                 60, "60' Z2 + 5×1' kadence 100",      11, "11 km Z2", 90,  "90' Z2", 0, "Start. Alt let i Z2", B1)
 w(8,  "8 km Z2 + 4 strides",     75, "FTP-test (20')",                 12, "12 km Z2", 105, "105' Z2", 0, "FTP-test onsdag", B1)
 w(9,  "9 km Z2",                 75, "75' Z2 + 4×4' høj kadence",      13, "13 km Z2", 120, "120' Z2", 0, "", B1)
-w(6,  "6 km Z2",                 60, "60' Z2",                         10, "10 km Z2", 75,  "75' Z2", 0, "Nedtrapning (jul)", B1)
+w(6,  "6 km Z2",                 60, "60' Z2",                         21.1, "Tor 24/12: rolig halvmaraton; lør hvile", 75,  "75' Z2", 0, "Nedtrapning (jul)", B1, swim=60)
 w(9,  "9 km Z2 + 4 strides",     75, "75': 2×10' tempo",               14, "14 km Z2", 135, "135' Z2", 0, "Første tempo på cyklen", B1)
 w(9,  "9 km Z2",                 75, "75': 3×10' tempo",               15, "15 km Z2", 150, "150' Z2", 0, "", B1)
 w(10, "10 km Z2 + 4 strides",    80, "80': 3×12' tempo",               16, "16 km Z2", 150, "150' Z2 (øv ernæring)", 0, "Start ernæringsøvelse", B1)
