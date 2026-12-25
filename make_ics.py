@@ -7,12 +7,12 @@ with contextlib.redirect_stdout(buf):
     ns = runpy.run_path(os.path.join(HERE, 'plan.py'))
 rows, dk, RACE = ns['rows'], ns['dk'], ns['race']
 
-# ---------- Zoner (foreløbige: FTP 238 W fra testen 9/12, løbetal er gæt indtil 5 km-testen) ----------
+# ---------- Zoner (foreløbige: FTP 238 W fra testen 9/12, løbetal ud fra 5 km på 21:00) ----------
 W_Z2, W_TEMPO, W_SS, W_RW = "135–175 W", "180–205 W", "210–225 W", "155–170 W"
 BIKE_ZONES = (f"Cykelzoner (FTP 238 W, foreløbig – genberegnes efter hver FTP-test): Z2 {W_Z2} · tempo {W_TEMPO} · "
               f"sweet spot {W_SS} · race-watt {W_RW} (65–72 % af FTP). Kadence 85–95 rpm.")
-RUN_ZONES = ("Løbezoner (foreløbige indtil 5 km-testen 23/1): Z2 5:40–6:00/km · tempo 5:15–5:30 · "
-             "Ironman-pace i træning 6:00–6:15 · racedag, første 10 km af maraton 6:15–6:30.")
+RUN_ZONES = ("Løbezoner (ud fra 5 km på 21:00 i efteråret; justeres efter 5 km-testen 23/1): Z2 5:20–5:50/km · tempo 4:35–4:50 · "
+             "Ironman-pace i træning 5:45–6:00 · racedag, første 10 km af maraton 6:00–6:15.")
 LBL = {"tempo": ("tempo", W_TEMPO), "sweet spot": ("sweet spot", W_SS), "race-watt": ("race-watt", W_RW)}
 
 def r5(x): return int(round(x / 5.0)) * 5
@@ -49,7 +49,7 @@ def run_program(txt, wk, is_act=False):
     m = re.match(r"^(\d+) km Z2(?: \+ (\d+) strides)?$", txt)
     if m:
         km, st = int(m.group(1)), m.group(2)
-        P.append(f"Rolig løbetur: {km} km i Z2 (5:40–6:00/km). Du skal kunne føre en samtale hele vejen – hold hellere igen end at presse.")
+        P.append(f"Rolig løbetur: {km} km i Z2 (5:20–5:50/km). Du skal kunne føre en samtale hele vejen – hold hellere igen end at presse.")
         if st:
             P.append(f"Til sidst {st} strides: ca. 20 sek. glidende acceleration til omkring 5 km-fart (ikke sprint), 60 sek. gang/jog imellem. Skal føles let og afslappet.")
         return P, km * 6
@@ -57,14 +57,14 @@ def run_program(txt, wk, is_act=False):
     if m:
         km, tm = int(m.group(1)), int(m.group(2))
         P += [f"{km} km i alt.", "Opvarmning: 2–3 km Z2.",
-              f"Hovedsæt: {tm}' tempo (5:15–5:30/km) – kontrolleret hårdt, du kan sige korte sætninger.",
+              f"Hovedsæt: {tm}' tempo (4:35–4:50/km) – kontrolleret hårdt, du kan sige korte sætninger.",
               "Resten i Z2, mindst 1 km nedkøling."]
         return P, km * 6
     m = re.match(r"^(\d+) km: (\d+) km Ironman-pace$", txt)
     if m:
         km, ik = int(m.group(1)), int(m.group(2))
         P += [f"{km} km i alt.", "Start: 2 km Z2.",
-              f"{ik} km i Ironman-pace (6:00–6:15/km): øv at ramme tempoet jævnt og afslappet – ikke hurtigere.",
+              f"{ik} km i Ironman-pace (5:45–6:00/km): øv at ramme tempoet jævnt og afslappet – ikke hurtigere.",
               "Resten i Z2 som nedkøling."]
         return P, km * 6
     if txt.startswith("5 km-test"):
@@ -96,7 +96,7 @@ def run_program(txt, wk, is_act=False):
 
 # ---------- Cykel ----------
 def brick_lines(b):
-    return [f"Brick: skift hurtigt til løbesko (under 3 min) og løb {b}' i Ironman-pace (6:00–6:15/km) – ikke hurtigere, selv om det føles let. "
+    return [f"Brick: skift hurtigt til løbesko (under 3 min) og løb {b}' i Ironman-pace (5:45–6:00/km) – ikke hurtigere, selv om det føles let. "
             "De første 5' føles benene underlige; det er normalt. Korte, lette skridt."]
 
 def bike_program(txt, wk, is_sun=False, sat_bike=False):
@@ -237,11 +237,11 @@ for i, d in enumerate(rows, start=1):
         fri = RACE - dt.timedelta(days=1)
         add(fri, "act", f"Aktivering: {d['sat_txt']}", compose(header(i, d, fri), prog))
         race = [
-            "Mål: gennemfør, nyd det og hold tilbage i starten. Skøn (dec 2026): ca. 11:50 (spænd 11:20–12:30).",
+            "Mål: gennemfør, nyd det og hold tilbage i starten. Skøn (dec 2026): ca. 11:25 (spænd 10:55–12:10).",
             "Svømning: forvent ca. 1:15. Start roligt, find gode fødder, tag det ikke for hårdt.",
             f"Cykel: race-watt = 65–68 % af din seneste FTP (nedre halvdel af 65–72 %); kadence 85–95 rpm; hold watten jævn – ingen spurter. "
             "Spis/drik fra de første 15 min.",
-            "Løb: de første 10 km i 6:15–6:30/km, selv om det føles for let. Gå gennem depoterne, hvis du har brug for det.",
+            "Løb: de første 10 km i 6:00–6:15/km, selv om det føles for let. Gå gennem depoterne, hvis du har brug for det.",
             "Affald kun i affaldszonerne ved depoterne.",
         ]
         fuel = ("Cykel: 80 g kulhydrat/t (op til 90, hvis trænet) · Løb: 50–60 g/t (op til 70) · drik 500–750 ml/t med salt. "
@@ -252,15 +252,7 @@ for i, d in enumerate(rows, start=1):
         sk = d.get('sat_kind', 'Løb')
         if i == 4:   # juleaften: svømmehal lukket, lørdagens lange tur løbes torsdag som rolig halvmaraton
             thu = mon + dt.timedelta(days=3)
-            add(thu, "run", "Løb: rolig halvmaraton (21,1 km)", compose(
-                f"Uge 4 af 38 · {d['phase']} · ca. {dk(d['hours'])} t i alt inkl. tirsdagens svømning · Erstatter svømning (hallen er lukket) og lørdagens løb",
-                ["Km 1-5: 6:00-6:10/km. Skal føles for let.",
-                 "Km 6-16: 5:50-6:00/km i Z2. Du skal kunne føre en samtale.",
-                 "Km 17-21: hold farten. Kun hvis alt føles godt, må du gå ned mod 5:40/km.",
-                 "Forventet tid: ca. 2:03-2:07. Det er en lang rolig tur, ikke en test.",
-                 "Stop eller gå hjem ved skarp smerte, eller hvis du begynder at halte. Læg gerne ruten, så du kan korte af ved 15 km."],
-                "Let morgenmad 1-2 timer før (fx hvidt brød med marmelade). Undervejs 20-30 g kulhydrat/t, fx en banan efter ca. 45 min og sukkervand resten af vejen. Drik lidt hver 20. min.",
-                RUN_ZONES, tail="Skriv til Claude: tid, gennemsnitspuls, og hvordan ben og mave havde det."))
+            add(thu, "run", "Løb: 15 km (gennemført)", "Gennemført: 15 km i 5:05/km, ca. 1:16, puls ca. 150. Planen var en rolig halvmaraton, forkortet af tidsnød.")
             add(sat, "bike", "Cykel: 45' helt let (restitution)", compose(
                 f"Uge 4 af 38 · {d['phase']} · ca. {dk(d['hours'])} t i alt · Flyttet fra fredag",
                 ["45' på hometrainer ved 100-135 W, kadence 85-95 rpm. Benene skal føles bedre bagefter end før.",
