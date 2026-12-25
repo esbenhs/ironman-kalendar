@@ -11,7 +11,7 @@ rows, dk, RACE = ns['rows'], ns['dk'], ns['race']
 W_Z2, W_TEMPO, W_SS, W_RW = "135–175 W", "180–205 W", "210–225 W", "155–170 W"
 BIKE_ZONES = (f"Cykelzoner (FTP 238 W, foreløbig – genberegnes efter hver FTP-test): Z2 {W_Z2} · tempo {W_TEMPO} · "
               f"sweet spot {W_SS} · race-watt {W_RW} (65–72 % af FTP). Kadence 85–95 rpm.")
-RUN_ZONES = ("Løbezoner (ud fra 5 km på 21:00 i efteråret; justeres efter 5 km-testen 23/1): Z2 5:20–5:50/km · tempo 4:35–4:50 · "
+RUN_ZONES = ("Løbezoner (ud fra 5 km på 21:00 i efteråret; justeres efter 5 km-testen 23/1): Z2 5:30–6:00/km (puls 130–145) · tempo 4:35–4:50 · "
              "Ironman-pace i træning 5:45–6:00 · racedag, første 10 km af maraton 6:00–6:15.")
 LBL = {"tempo": ("tempo", W_TEMPO), "sweet spot": ("sweet spot", W_SS), "race-watt": ("race-watt", W_RW)}
 
@@ -49,7 +49,7 @@ def run_program(txt, wk, is_act=False):
     m = re.match(r"^(\d+) km Z2(?: \+ (\d+) strides)?$", txt)
     if m:
         km, st = int(m.group(1)), m.group(2)
-        P.append(f"Rolig løbetur: {km} km i Z2 (5:20–5:50/km). Du skal kunne føre en samtale hele vejen – hold hellere igen end at presse.")
+        P.append(f"Rolig løbetur: {km} km i Z2 (5:30–6:00/km, puls ca. 130–145). Pulsen bestemmer: stiger den over 145, så sæt farten ned. Du skal kunne føre en samtale hele vejen – hold hellere igen end at presse.")
         if st:
             P.append(f"Til sidst {st} strides: ca. 20 sek. glidende acceleration til omkring 5 km-fart (ikke sprint), 60 sek. gang/jog imellem. Skal føles let og afslappet.")
         return P, km * 6
