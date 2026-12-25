@@ -14,7 +14,7 @@ B1, B2, OP, SP, TP = "Basis 1", "Basis 2", "Opbygning", "Specifik", "Taper"
 w(8,  "8 km Z2",                 60, "60' Z2 + 5×1' kadence 100",      11, "11 km Z2", 90,  "90' Z2", 0, "Start. Alt let i Z2", B1)
 w(8,  "8 km Z2 + 4 strides",     75, "FTP-test (20')",                 12, "12 km Z2", 105, "105' Z2", 0, "FTP-test onsdag", B1)
 w(9,  "9 km Z2",                 75, "75' Z2 + 4×4' høj kadence",      13, "13 km Z2", 120, "120' Z2", 0, "", B1)
-w(6,  "6 km Z2",                 60, "60' Z2",                         21.1, "Tor 24/12: rolig halvmaraton; fre 25/12: 45' let cykel; lør hvile", 75,  "75' Z2", 0, "Nedtrapning (jul)", B1, swim=60)
+w(6,  "6 km Z2",                 60, "60' Z2",                         21.1, "Tor 24/12: rolig halvmaraton; lør 26/12: 45' let cykel", 75,  "75' Z2", 0, "Nedtrapning (jul)", B1, swim=60)
 w(9,  "9 km Z2 + 4 strides",     75, "75': 2×10' tempo",               14, "14 km Z2", 135, "135' Z2", 0, "Første tempo på cyklen", B1)
 w(9,  "9 km Z2",                 75, "75': 3×10' tempo",               15, "15 km Z2", 150, "150' Z2", 0, "", B1)
 w(10, "10 km Z2 + 4 strides",    80, "80': 3×12' tempo",               16, "16 km Z2", 150, "150' Z2 (øv ernæring)", 0, "Start ernæringsøvelse", B1)
@@ -92,7 +92,7 @@ for i, d in enumerate(W, start=1):
     mon_min = d['mon_min'] if d['mon_min'] else d['mon_km']*5.83
     sat_min = d['sat_min'] if d['sat_min'] is not None else d['sat_km']*6.0
     tot = mon_min + sat_min + d['wed_min'] + d['sun_min'] + d['brick'] + d['swim']
-    if i == 4: tot += 45   # ekstra let cykel 25/12
+    if i == 4: tot += 45   # ekstra let cykel 26/12
     if i == 38:
         tot = mon_min + d['wed_min'] + 25 + 50   # race week sessions, excl. race
     d['mon'] = mon; d['hours'] = tot/60

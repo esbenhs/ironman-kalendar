@@ -261,14 +261,12 @@ for i, d in enumerate(rows, start=1):
                  "Stop eller gå hjem ved skarp smerte, eller hvis du begynder at halte. Læg gerne ruten, så du kan korte af ved 15 km."],
                 "Let morgenmad 1-2 timer før (fx hvidt brød med marmelade). Undervejs 20-30 g kulhydrat/t, fx en banan efter ca. 45 min og sukkervand resten af vejen. Drik lidt hver 20. min.",
                 RUN_ZONES, tail="Skriv til Claude: tid, gennemsnitspuls, og hvordan ben og mave havde det."))
-            fri4 = mon + dt.timedelta(days=4)
-            add(fri4, "bike", "Cykel: 45' helt let (restitution)", compose(
-                f"Uge 4 af 38 · {d['phase']} · ca. {dk(d['hours'])} t i alt · Dagen efter halvmaraton",
+            add(sat, "bike", "Cykel: 45' helt let (restitution)", compose(
+                f"Uge 4 af 38 · {d['phase']} · ca. {dk(d['hours'])} t i alt · Flyttet fra fredag",
                 ["45' på hometrainer ved 100-135 W, kadence 85-95 rpm. Benene skal føles bedre bagefter end før.",
-                 "Meget ømme ben: kør 20-30' eller tag en gåtur i stedet.",
+                 "Tømmermænd eller meget ømme ben: drik vand og spis først, og kør 20-30' eller tag en gåtur i stedet.",
                  "Valgfrit bagefter: 15-20' core og overkrop. Ingen benøvelser."],
                 "Vand er nok på så kort en tur."))
-            add(sat, "rest", "Hvile", "Helt fri. Drik godt med vand. Den lange tur blev løbet torsdag.")
         elif sk == "Cykel":
             add(sat, "bike", f"Cykel: {d['sat_txt']}", bike_event(i, d, sat, d['sat_txt'], True))
         else:

@@ -4,7 +4,7 @@
 | 1 · 30/11 | 8 km Z2 | 60' Z2 + 5×1' kadence 100 | 11 km Z2 | 90' Z2 | 6,4 | Basis 1 – Start. Alt let i Z2 |
 | 2 · 7/12 | 8 km Z2 + 4 strides | FTP-test (20') | 12 km Z2 | 105' Z2 | 7,0 | Basis 1 – FTP-test onsdag |
 | 3 · 14/12 | 9 km Z2 | 75' Z2 + 4×4' høj kadence | 13 km Z2 | 120' Z2 | 7,4 | Basis 1 |
-| 4 · 21/12 | 6 km Z2 | 60' Z2 | Tor 24/12: rolig halvmaraton; fre 25/12: 45' let cykel; lør hvile | 75' Z2 | 6,7 | Basis 1 – Nedtrapning (jul) |
+| 4 · 21/12 | 6 km Z2 | 60' Z2 | Tor 24/12: rolig halvmaraton; lør 26/12: 45' let cykel | 75' Z2 | 6,7 | Basis 1 – Nedtrapning (jul) |
 | 5 · 28/12 | 9 km Z2 + 4 strides | 75': 2×10' tempo | 14 km Z2 | 160' Z2 | 8,2 | Basis 1 – Første tempo på cyklen |
 | 6 · 4/1 | 9 km Z2 | 75': 3×10' tempo | 15 km Z2 | 180' Z2 | 8,6 | Basis 1 |
 | 7 · 11/1 | 10 km Z2 + 4 strides | 80': 3×12' tempo | 16 km Z2 | 180' Z2 (øv ernæring) | 8,9 | Basis 1 – Start ernæringsøvelse |
